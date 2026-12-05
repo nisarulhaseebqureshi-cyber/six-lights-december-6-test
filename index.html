@@ -1,0 +1,1734 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark light" />
+<link rel="icon" href="data:," />
+<title>Six Lights for December 6 — Happy Birthday, Faria</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,500;1,600;1,700&family=Manrope:wght@400;500;600;700;800&family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/birthday-song.mp3" as="audio" type="audio/mpeg">
+<style>
+  :root{
+    --night:#0b1026;
+    --night-2:#121a3d;
+    --night-3:#1a2450;
+    --cream:#fdf6e9;
+    --cream-2:#f7ecd4;
+    --paper:#fffaf0;
+    --ink:#221a12;
+    --ink-2:#57493a;
+    --muted:#8d7c68;
+    --gold:#c99a2e;
+    --gold-2:#eec25e;
+    --gold-3:#ffd97a;
+    --gold-soft:#f7ead0;
+    --line:rgba(238,194,94,.28);
+    --card:rgba(253,246,233,.06);
+    --card-border:rgba(238,194,94,.22);
+    --shadow:0 24px 60px rgba(0,0,0,.45);
+    --shadow-sm:0 10px 28px rgba(0,0,0,.3);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;min-height:100vh;min-height:100svh;color:var(--cream);font-family:"Manrope",system-ui,sans-serif;line-height:1.6;overflow-x:hidden;
+    background:
+      radial-gradient(700px 460px at 50% 108%, rgba(150,180,215,.22), transparent 64%),
+      linear-gradient(180deg,#0b1424 0%,#182c45 55%,#223853 100%);
+  }
+  a{color:inherit}
+  button{font-family:inherit}
+  :focus-visible{outline:2px solid var(--gold-2);outline-offset:3px;border-radius:8px}
+
+  .stars-bg{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+  .twinkle{position:absolute;color:var(--gold-2);opacity:.5;animation:tw 3s ease-in-out infinite;line-height:1}
+  @keyframes tw{0%,100%{opacity:.14;transform:scale(.8) rotate(0deg)}50%{opacity:.85;transform:scale(1.18) rotate(18deg)}}
+  .shooting{position:fixed;width:110px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--gold-3));z-index:0;pointer-events:none;opacity:0;transform:rotate(-24deg)}
+  .shooting.go{animation:shoot 1.6s ease forwards}
+  @keyframes shoot{0%{opacity:0;transform:rotate(-24deg) translateX(0)}12%{opacity:1}100%{opacity:0;transform:rotate(-24deg) translateX(-46vw)}}
+  /* Sample 8 — Chandni Raat with falling golden sparkle: fixed moon, drifting
+     clouds and falling sparkles behind the existing twinkling stars. */
+  .moon-bg{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden;
+    background:
+      radial-gradient(700px 460px at 50% 108%, rgba(150,180,215,.22), transparent 64%),
+      linear-gradient(180deg,#0b1424 0%,#182c45 55%,#223853 100%)}
+  .moon-bg .moon{position:absolute;top:34px;right:9%;width:104px;height:104px;border-radius:50%;background:radial-gradient(circle at 38% 34%, #fffdf4, #f3e6bd 58%, #d9c48a);box-shadow:0 0 60px 26px rgba(255,240,190,.32), 0 0 130px 60px rgba(255,240,190,.14);animation:moonPulse 6s ease-in-out infinite}
+  .moon-bg .cloud{position:absolute;border-radius:50%;background:rgba(226,238,250,.16);filter:blur(18px)}
+  .moon-bg .cloud.a{width:280px;height:64px;left:-4%;top:16%;animation:driftCloud 28s ease-in-out infinite alternate}
+  .moon-bg .cloud.b{width:340px;height:72px;right:-6%;top:52%;animation:driftCloudRev 36s ease-in-out infinite alternate}
+  .moon-bg .cloud.c{width:240px;height:54px;left:32%;bottom:6%;animation:driftCloud 24s ease-in-out infinite alternate;animation-delay:3s}
+  .moon-bg .fall{position:absolute;top:-14px;width:6px;height:6px;border-radius:50%;background:#ffe9a8;box-shadow:0 0 10px 3px rgba(255,233,168,.7);opacity:0;animation:fallDown linear infinite}
+  .moon-bg .f1{left:9%;animation-duration:8.5s;animation-delay:0s}
+  .moon-bg .f2{left:24%;width:5px;height:5px;animation-duration:11s;animation-delay:2.6s}
+  .moon-bg .f3{left:41%;animation-duration:9.5s;animation-delay:1.2s}
+  .moon-bg .f4{left:58%;width:5px;height:5px;animation-duration:12s;animation-delay:4s}
+  .moon-bg .f5{left:74%;animation-duration:9s;animation-delay:.6s}
+  .moon-bg .f6{left:88%;width:4px;height:4px;animation-duration:10.5s;animation-delay:3.2s}
+  @keyframes driftCloud{from{transform:translateX(-18px)}to{transform:translateX(38px)}}
+  @keyframes driftCloudRev{from{transform:translateX(26px)}to{transform:translateX(-32px)}}
+  @keyframes moonPulse{0%,100%{box-shadow:0 0 60px 26px rgba(255,240,190,.32), 0 0 130px 60px rgba(255,240,190,.14)}50%{box-shadow:0 0 80px 34px rgba(255,240,190,.44), 0 0 155px 72px rgba(255,240,190,.21)}}
+  @keyframes fallDown{0%{transform:translateY(-10px);opacity:0}12%{opacity:.95}85%{opacity:.65}100%{transform:translateY(90vh);opacity:0}}
+  @media(max-width:640px){.moon-bg .moon{width:76px;height:76px;top:22px}}
+  @media (prefers-reduced-motion: reduce){.twinkle,.shooting,.moon-bg .moon,.moon-bg .cloud,.moon-bg .fall{animation:none} html{scroll-behavior:auto}}
+
+  .wrap{position:relative;z-index:1;max-width:1020px;margin:0 auto;padding:0 20px 56px}
+
+  /* ---------- buttons ---------- */
+  .btn{appearance:none;border:0;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:800;font-size:15px;padding:14px 24px;border-radius:999px;min-height:48px;transition:transform .18s, box-shadow .18s, border-color .18s}
+  .btn-gold{background:linear-gradient(120deg,var(--gold-3),var(--gold));color:#2c1d04;box-shadow:0 12px 26px rgba(201,154,46,.32)}
+  .btn-gold:hover{transform:translateY(-2px)}
+  .btn-ghost{background:rgba(253,246,233,.05);color:var(--cream);border:1px solid var(--card-border)}
+  .btn-ghost:hover{border-color:var(--gold-2);transform:translateY(-2px)}
+  .btn-paper{background:var(--ink);color:var(--cream)}
+  .btn-paper:hover{transform:translateY(-2px)}
+  .btn-outline-paper{background:transparent;color:var(--ink);border:1px solid #d9c9a8}
+  .btn-outline-paper:hover{border-color:var(--gold);transform:translateY(-2px)}
+
+  /* ---------- cover ---------- */
+  .cover{padding:54px 0 8px;text-align:center;position:relative}
+  .cover-glow{position:absolute;left:50%;top:96px;transform:translateX(-50%);width:min(640px,94vw);height:340px;background:radial-gradient(ellipse at center, rgba(238,194,94,.2), transparent 68%);pointer-events:none}
+  .coming-line{margin:8px auto 0;max-width:680px;text-align:center;font-size:clamp(19px,4.4vw,30px);line-height:1.5;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-2)}
+  .date-pill{position:relative;display:inline-flex;align-items:center;gap:9px;background:rgba(253,246,233,.06);border:1px solid var(--card-border);padding:9px 16px;border-radius:999px;font-size:12.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2)}
+  .date-pill i{width:7px;height:7px;background:var(--gold-2);border-radius:50%;display:block;box-shadow:0 0 0 4px rgba(238,194,94,.16)}
+  .cover-small{margin:28px 0 0;font-family:"Caveat",cursive;font-size:29px;color:var(--gold-2);transform:rotate(-1deg)}
+  .cover h1{position:relative;font-family:"Playfair Display",serif;font-size:clamp(46px,9.4vw,84px);line-height:.96;letter-spacing:-.02em;margin:10px 0 4px;font-weight:900;color:var(--cream)}
+  .cover h1 em{font-style:italic;font-weight:700;color:var(--gold-2)}
+  .cover .name{font-family:"Caveat",cursive;font-size:clamp(44px,8vw,68px);line-height:1.05;color:var(--cream);margin:10px 0 0;transform:rotate(-1.2deg)}
+  .cover .name b{font-weight:700;position:relative;padding:0 10px;white-space:nowrap}
+  .cover .name b::after{content:"";position:absolute;left:2px;right:2px;bottom:4px;height:9px;background:linear-gradient(90deg,transparent,rgba(238,194,94,.5),transparent);z-index:-1;border-radius:99px}
+  .flourish{display:flex;justify-content:center;margin:16px auto 0;color:var(--gold)}
+  .cover p.lead{max-width:600px;margin:18px auto 0;color:rgba(253,246,233,.82);font-size:17px;line-height:1.75}
+  .cover p.lead strong{color:var(--cream)}
+  .cover-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+  .wait-note{display:none;max-width:520px;margin:20px auto 0;padding:14px 18px;border:1px dashed var(--line);border-radius:14px;color:rgba(253,246,233,.8);font-size:14.5px;line-height:1.65}
+  .wait-note.show{display:block}
+  .cover-chips{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:22px}
+  .cover-chips span{display:inline-flex;align-items:center;gap:7px;background:rgba(253,246,233,.05);border:1px solid var(--card-border);padding:7px 12px;border-radius:999px;font-size:12.5px;font-weight:700;color:rgba(253,246,233,.78)}
+  .cover-chips span i{font-style:normal;color:var(--gold-2)}
+  .mute-btn{position:fixed;right:16px;bottom:16px;z-index:60;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(11,16,38,.82);border:1px solid var(--card-border);color:var(--gold-2);cursor:pointer;backdrop-filter:blur(6px);box-shadow:var(--shadow-sm);padding:0}
+  .mute-btn:hover{border-color:var(--gold-2)}
+  .mute-btn svg{width:20px;height:20px;display:block}
+  .mute-btn .icon-off{display:none}
+  .mute-btn[aria-pressed="true"]{color:rgba(253,246,233,.55);background:rgba(11,16,38,.55);opacity:.65}
+  .mute-btn[aria-pressed="true"] .icon-on{display:none}
+  .mute-btn[aria-pressed="true"] .icon-off{display:block}
+  @media(max-width:480px){.mute-btn{right:12px;bottom:12px}}
+  .song-start-btn{position:fixed;right:16px;bottom:72px;z-index:60;display:none;align-items:center;gap:7px;background:rgba(11,16,38,.92);border:1px solid var(--gold-2);color:var(--gold-3);border-radius:999px;padding:10px 16px;font-size:13.5px;font-weight:800;cursor:pointer;box-shadow:var(--shadow-sm);backdrop-filter:blur(6px);max-width:calc(100vw - 24px);text-align:center;line-height:1.35}
+  .song-start-btn.show{display:inline-flex}
+  .song-start-btn:hover{border-color:var(--gold-3)}
+  @media(max-width:480px){.song-start-btn{right:12px;bottom:68px}}
+
+  /* ---------- countdown (flip-board) ---------- */
+  .countdown{margin:30px auto 0;max-width:700px;background:rgba(253,246,233,.05);border:1px solid var(--card-border);border-radius:24px;box-shadow:var(--shadow);padding:26px 18px 18px;text-align:center;position:relative;overflow:hidden;backdrop-filter:blur(6px)}
+  .countdown h3{margin:0;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(253,246,233,.6);font-weight:800}
+  .countdown .units{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+  .unit{background:linear-gradient(180deg,#232c58,#161d40);border:1px solid rgba(238,194,94,.3);border-radius:14px;padding:16px 6px 13px;position:relative;overflow:hidden}
+  .unit::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.55);box-shadow:0 1px 0 rgba(253,246,233,.08)}
+  .unit b{font-family:"Playfair Display",serif;font-size:36px;line-height:1;display:block;color:var(--gold-3)}
+  .unit span{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(253,246,233,.55);font-weight:800}
+  .countdown .note{margin:14px 0 2px;font-size:13px;color:rgba(253,246,233,.55)}
+  .countdown .today-msg{display:none;margin-top:12px}
+  .countdown .today-msg .t1{font-family:"Playfair Display",serif;font-size:26px;font-style:italic;color:var(--gold-2);margin:0}
+  .countdown .today-msg .t2{font-size:14px;color:rgba(253,246,233,.75);margin:6px 0 14px}
+  .countdown.is-today .units,.countdown.is-today .note{display:none}
+  .countdown.is-today .today-msg{display:block}
+
+
+  /* ---------- journey progress ---------- */
+  .journey{max-width:700px;margin:18px auto 0;display:flex;align-items:center;gap:12px;font-size:13px;font-weight:700;color:rgba(253,246,233,.7)}
+  .journey .track{flex:1;height:6px;border-radius:99px;background:rgba(253,246,233,.1);overflow:hidden}
+  .journey .fill{height:100%;width:0%;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--gold-3));transition:width .5s ease}
+  @media (prefers-reduced-motion: reduce){.journey .fill{transition:none}}
+
+  section{margin-top:64px}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+  .sec-head .kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--gold-2);margin:0 0 8px}
+  .sec-head h2{font-family:"Playfair Display",serif;font-size:clamp(30px,5vw,42px);line-height:1.04;margin:0;letter-spacing:-.01em;color:var(--cream)}
+  .sec-head h2 em{color:var(--gold-2);font-style:italic}
+  .sec-head>p{margin:0;color:rgba(253,246,233,.62);max-width:420px;font-size:15px;line-height:1.65}
+  .divider{display:flex;align-items:center;gap:14px;margin:56px auto 0;max-width:520px;color:var(--gold)}
+  .divider::before,.divider::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--line))}
+  .divider::after{background:linear-gradient(90deg,var(--line),transparent)}
+
+  .how-to{margin:0 auto 18px;max-width:640px;text-align:center;font-size:14.5px;font-weight:800;color:var(--gold-2);line-height:1.55}
+  .panel .how-to{margin:14px auto 2px}
+
+  .panel{background:var(--card);border:1px solid var(--card-border);border-radius:26px;padding:clamp(24px,5vw,40px);position:relative;overflow:hidden;box-shadow:var(--shadow)}
+
+  /* ---------- constellation ---------- */
+  .constellation-sky{position:relative;margin-top:8px}
+  .constellation-sky svg{width:100%;height:auto;display:block;overflow:visible}
+  .c-line{stroke:var(--gold-2);stroke-width:4.5;stroke-linecap:round;opacity:.92;stroke-dasharray:var(--len,300);stroke-dashoffset:var(--len,300);transition:stroke-dashoffset .55s ease;filter:drop-shadow(0 0 5px rgba(238,194,94,.85)) drop-shadow(0 0 13px rgba(238,194,94,.4))}
+  .c-line.on{stroke-dashoffset:0}
+  @media (prefers-reduced-motion: reduce){.c-line{transition:none}}
+  .c-star{cursor:pointer}
+  .c-star .halo{fill:rgba(238,194,94,0);transition:fill .4s}
+  .c-star.lit .halo{fill:rgba(238,194,94,.13)}
+  .c-star .ring{fill:rgba(11,16,38,.6);stroke:#5d657f;stroke-width:2.5;transition:stroke .35s, fill .35s}
+  .c-star.lit .ring{stroke:var(--gold-2);fill:rgba(238,194,94,.16);filter:drop-shadow(0 0 7px rgba(238,194,94,.85));animation:dotPop .45s ease}
+  @keyframes dotPop{0%{transform:scale(1)}40%{transform:scale(1.28)}100%{transform:scale(1)}}
+  .c-star .ring{transform-box:fill-box;transform-origin:center}
+  @media (prefers-reduced-motion: reduce){.c-star.lit .ring{animation:none}}
+  .c-star .core{fill:#454e6e;transition:fill .35s}
+  .c-star.lit .core{fill:var(--gold-3);filter:drop-shadow(0 0 5px rgba(255,217,122,.9))}
+  .c-star:focus-visible{outline:none}
+  .c-star:focus-visible .halo{fill:rgba(238,194,94,.25)}
+  .star-progress{margin-top:16px;font-size:13.5px;font-weight:800;letter-spacing:.06em;color:var(--gold-2);text-transform:uppercase}
+  .wish-display{margin-top:14px;background:rgba(11,16,38,.55);border:1px solid var(--card-border);border-radius:18px;padding:20px 22px;min-height:104px}
+  .wish-display .w-title{font-family:"Caveat",cursive;font-size:31px;color:var(--gold-2);line-height:1.1;margin:0 0 6px}
+  .wish-display p{margin:0;color:rgba(253,246,233,.9);line-height:1.7;font-size:15.5px;max-width:640px}
+  .constellation-done{display:none;margin-top:14px;font-family:"Caveat",cursive;font-size:27px;color:var(--gold-3)}
+  .constellation-done.show{display:block}
+
+  /* ---------- cake ---------- */
+  .cake-panel{text-align:center}
+  .cake-panel h2{font-family:"Playfair Display",serif;font-size:clamp(30px,5vw,40px);line-height:1.05;margin:0 0 10px;color:var(--cream)}
+  .cake-panel h2 em{color:var(--gold-2);font-style:italic}
+  .cake-panel>p{color:rgba(253,246,233,.72);margin:0 auto 6px;max-width:520px;line-height:1.7;font-size:15.5px}
+  .cake-greeting{margin:0 0 8px}
+  .cake-greeting .greet{font-family:"Playfair Display",serif;font-size:clamp(38px,6.4vw,52px);line-height:1.04;margin:0;color:var(--cream);font-weight:900;letter-spacing:-.01em}
+  .cake-greeting .greet em{color:var(--gold-2);font-style:italic}
+  .cake-greeting .greet-sub{font-family:"Caveat",cursive;font-size:28px;line-height:1.1;color:var(--gold-2);margin:6px 0 0}
+  .cake-wishes{list-style:none;margin:20px auto 2px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:740px;text-align:left}
+  .cake-wishes li{background:rgba(11,16,38,.45);border:1px solid var(--card-border);border-radius:14px;padding:14px 16px;font-size:14px;line-height:1.6;color:rgba(253,246,233,.88)}
+  .cake-wishes li b{display:block;font-family:"Playfair Display",serif;font-size:16.5px;font-style:italic;color:var(--gold-3);margin-bottom:4px}
+  @media(max-width:640px){.cake-wishes{grid-template-columns:1fr}}
+  .make-wish .mw-cut{font-size:15.5px;font-weight:800;color:var(--cream);margin:10px 0 0}
+  .cake-stage{display:grid;place-items:center;padding:14px 0 4px;position:relative}
+  .cake-glow{position:absolute;width:min(430px,96vw);height:min(430px,96vw);border-radius:50%;background:radial-gradient(circle,rgba(246,185,59,.3),transparent 65%);transition:opacity .6s;pointer-events:none}
+  .cake-glow.off{opacity:.1}
+  .cake-svg{width:min(430px,100%);height:auto;position:relative}
+  .flame{transform-box:fill-box;transform-origin:50% 100%;animation:flicker .9s ease-in-out infinite alternate;transition:opacity .35s, transform .35s;cursor:pointer;filter:drop-shadow(0 0 7px rgba(246,185,59,.9)) drop-shadow(0 0 18px rgba(240,140,40,.5))}
+  .flame.out{opacity:0;transform:scale(.15);pointer-events:none;filter:none}
+  .flame-hit{cursor:pointer;fill:transparent}
+  @keyframes flicker{from{transform:scaleY(1) rotate(-2deg)}to{transform:scaleY(1.14) rotate(2deg)}}
+  @media (prefers-reduced-motion: reduce){.flame{animation:none}}
+  .smoke{opacity:0;fill:none;stroke:rgba(253,246,233,.5);stroke-width:2;stroke-linecap:round}
+  .smoke.go{animation:smokeUp 1.6s ease forwards}
+  @keyframes smokeUp{0%{opacity:0;transform:translateY(4px)}30%{opacity:.8}100%{opacity:0;transform:translateY(-14px)}}
+  @media (prefers-reduced-motion: reduce){.smoke.go{animation:none}}
+  .cake-status{font-size:13.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-2);margin-top:6px;min-height:20px}
+  .make-wish{display:none;margin-top:8px}
+  .make-wish.show{display:block}
+  .make-wish .mw-big{font-family:"Playfair Display",serif;font-style:italic;font-size:30px;color:var(--gold-3);margin:0}
+  .make-wish .mw-small{font-family:"Caveat",cursive;font-size:26px;color:rgba(253,246,233,.85);margin:4px 0 0}
+  .cake-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px;position:relative}
+  .hold-hint{font-size:12.5px;color:rgba(253,246,233,.5);margin-top:10px}
+
+  /* ---------- letter ---------- */
+  .letter{background:
+      repeating-linear-gradient(180deg, transparent 0 33px, rgba(201,154,46,.14) 33px 34px),
+      linear-gradient(180deg,var(--paper),var(--cream-2));
+    color:var(--ink);border-radius:26px;box-shadow:var(--shadow);padding:clamp(28px,5vw,48px);position:relative;overflow:hidden}
+  .letter::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(var(--gold-2),var(--gold))}
+  .letter .dear{font-family:"Caveat",cursive;font-size:38px;line-height:1;margin-bottom:14px;color:#a8741a}
+  .letter .typed{color:var(--ink-2);font-size:16.5px;line-height:1.85;margin:0;max-width:690px;min-height:120px;white-space:pre-wrap}
+  .letter .typed .caret{display:inline-block;width:2px;height:1em;background:#a8741a;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  @media (prefers-reduced-motion: reduce){.letter .typed .caret{animation:none}}
+  .letter .sign{margin-top:22px;display:none;align-items:center;gap:14px;flex-wrap:wrap}
+  .letter .sign.show{display:flex}
+  .letter .sign .line{width:44px;height:1px;background:var(--gold)}
+  .letter .sign span{font-family:"Caveat",cursive;font-size:28px;color:var(--ink)}
+  .seal-btn{position:absolute;right:22px;top:22px;width:76px;height:76px;border-radius:50%;border:2px solid rgba(255,255,255,.4);cursor:pointer;background:radial-gradient(circle at 32% 28%, var(--gold-2), var(--gold) 60%, #8a6414);color:#fff8e6;display:grid;place-items:center;text-align:center;font-size:19px;font-weight:800;line-height:1.1;transform:rotate(10deg);box-shadow:0 10px 22px rgba(138,100,20,.4);transition:transform .25s, opacity .4s;padding:6px;z-index:2}
+  .seal-btn:hover{transform:rotate(6deg) scale(1.05)}
+  .seal-btn.broken{opacity:0;transform:rotate(30deg) scale(.6);pointer-events:none}
+  .seal-hint{position:absolute;right:22px;top:106px;width:76px;text-align:center;font-size:11px;font-weight:700;color:var(--muted);line-height:1.35}
+  .seal-hint.hide{display:none}
+  @media(max-width:560px){.seal-btn{width:62px;height:62px;font-size:16px;right:16px;top:16px}.seal-hint{right:16px;top:84px;width:62px}}
+  .letter-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+
+  /* ---------- bouquet ---------- */
+  .bouquet-panel{text-align:center}
+  .bouquet-panel h2{font-family:"Playfair Display",serif;font-size:clamp(30px,5vw,40px);line-height:1.05;margin:0 0 10px;color:var(--cream)}
+  .bouquet-panel h2 em{color:var(--gold-2);font-style:italic}
+  .bouquet-panel>p{color:rgba(253,246,233,.72);margin:0 auto;max-width:500px;line-height:1.7;font-size:15.5px}
+  .bouquet-stage{display:flex;justify-content:center;margin-top:10px}
+  .bouquet-wrap{position:relative;width:min(340px,84vw);aspect-ratio:320/250}
+  .bouquet-wrap svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+  .bloom-btn{position:absolute;width:68px;height:68px;transform:translate(-50%,-50%);border-radius:50%;background:transparent;border:2px solid transparent;cursor:pointer;padding:0}
+  .bloom-btn:hover{border-color:rgba(238,194,94,.35)}
+  .bloom-btn:focus-visible{border-color:var(--gold-2);outline:none}
+  .bloom-btn.done{pointer-events:none}
+  .bloom{cursor:pointer}
+  .bloom .petals{transform-origin:center;transform:scale(.12) rotate(-14deg);opacity:.25;transition:transform .7s cubic-bezier(.34,1.56,.64,1), opacity .5s}
+  .bloom.open .petals{transform:scale(1) rotate(0deg);opacity:1}
+  .bloom .bud{transition:opacity .4s}
+  .bloom.open .bud{opacity:0}
+  .bloom:focus-visible{outline:none}
+  .bloom:focus-visible .petals{opacity:.7}
+  .bloom-hit{fill:rgba(0,0,0,0);pointer-events:all}
+  @media (prefers-reduced-motion: reduce){.bloom .petals{transition:none}}
+  .bouquet-status{font-size:13.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-2);margin-top:8px;min-height:20px}
+  .bouquet-note{display:none;font-family:"Caveat",cursive;font-size:27px;color:var(--gold-3);margin-top:6px}
+  .bouquet-note.show{display:block}
+
+  /* ---------- year ahead ---------- */
+  .months{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  @media(max-width:760px){.months{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:400px){.months{grid-template-columns:1fr}}
+  .month{background:rgba(253,246,233,.05);border:1px solid var(--card-border);border-radius:16px;padding:18px 16px;position:relative}
+  .month::before{content:"";position:absolute;top:-5px;left:18px;width:9px;height:9px;border-radius:50%;background:var(--gold-2);box-shadow:0 0 0 4px rgba(238,194,94,.15)}
+  .month h3{margin:2px 0 6px;font-family:"Playfair Display",serif;font-size:17px;color:var(--gold-3)}
+  .month p{margin:0;color:rgba(253,246,233,.7);font-size:13.5px;line-height:1.6}
+  .month.first{border-color:var(--gold-2);background:rgba(238,194,94,.1)}
+
+  /* ---------- finale ---------- */
+  .finale-panel{text-align:center}
+  .finale-panel h2{font-family:"Playfair Display",serif;font-size:clamp(30px,5vw,40px);line-height:1.05;margin:0 0 10px;color:var(--cream)}
+  .finale-panel h2 em{color:var(--gold-2);font-style:italic}
+  .finale-panel>p{color:rgba(253,246,233,.72);margin:0 auto;max-width:500px;line-height:1.7;font-size:15.5px}
+  .lantern-stage{position:relative;height:230px;margin-top:6px;overflow:visible}
+  .lantern{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);cursor:pointer;background:none;border:0;padding:10px;min-width:64px;min-height:64px}
+  .lantern svg{display:block;margin:0 auto;filter:drop-shadow(0 0 18px rgba(238,194,94,.45))}
+  .lantern.risen{animation:rise 5s ease forwards}
+  @keyframes rise{0%{transform:translateX(-50%) translateY(0) scale(1)}100%{transform:translateX(-38%) translateY(-190px) scale(.45)}}
+  @media (prefers-reduced-motion: reduce){.lantern.risen{animation:none;opacity:.35}}
+  .lantern-hint{font-size:13px;color:rgba(253,246,233,.55);margin-top:2px}
+  .scratch-wrap{max-width:520px;margin:26px auto 0}
+  .scratch-label{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--gold-2);margin:0 0 12px}
+  .scratch-card{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--gold);background:linear-gradient(160deg,var(--paper),var(--cream-2));min-height:150px;display:grid;place-items:center;padding:28px 24px}
+  .scratch-card .hidden-wish{text-align:center;color:var(--ink)}
+  .scratch-card .hidden-wish .hw-big{font-family:"Playfair Display",serif;font-size:clamp(22px,4.6vw,28px);line-height:1.3;margin:0}
+  .scratch-card .hidden-wish .hw-big em{color:#a8741a;font-style:italic}
+  .scratch-card .hidden-wish .hw-small{font-family:"Caveat",cursive;font-size:24px;color:var(--ink-2);margin:8px 0 0}
+  .scratch-card canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:pointer}
+  .scratch-card canvas.done{opacity:0;pointer-events:none;transition:opacity .6s}
+  .final-close{margin-top:30px}
+  .final-close .big{font-family:"Playfair Display",serif;font-size:clamp(28px,5.4vw,42px);line-height:1.16;margin:0 auto;max-width:620px;color:var(--cream)}
+  .final-close .big em{color:var(--gold-2);font-style:italic}
+  .final-close p{color:rgba(253,246,233,.65);margin:14px auto 0;max-width:470px;line-height:1.7;font-size:15px}
+  .final-close .hand{font-family:"Caveat",cursive;font-size:31px;color:var(--cream);margin-top:20px}
+  .final-close .again{margin-top:24px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+
+  /* ---------- catch the gifts ---------- */
+  .catch-hud{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-bottom:14px}
+  .hud-pill{border:1px solid var(--card-border);border-radius:999px;padding:7px 14px;font-weight:800;font-size:14.5px;background:rgba(253,246,233,.05);color:var(--cream)}
+  .hud-pill b{color:var(--gold-2);font-size:17px}
+  .catch-status{font-size:14px;color:rgba(253,246,233,.65);font-weight:600}
+  .catch-arena{position:relative;height:360px;border-radius:18px;overflow:hidden;isolation:isolate;background:linear-gradient(180deg,#1a2450,#0f1738);border:1px solid var(--card-border)}
+  .catch-arena::before{content:"";position:absolute;inset:0;z-index:0;background-image:radial-gradient(circle at 20% 20%, #fff 0 2px, transparent 3px),radial-gradient(circle at 70% 12%, #ffe9a8 0 2px, transparent 3px),radial-gradient(circle at 45% 48%, #fff 0 1.5px, transparent 2.5px),radial-gradient(circle at 88% 58%, #fff 0 2px, transparent 3px);background-size:260px 260px;opacity:.7}
+  .catch-floor{position:absolute;left:0;right:0;bottom:0;height:10px;z-index:1;background:repeating-linear-gradient(90deg,var(--gold-2) 0 26px,#8a6a1c 26px 52px)}
+  .catch-idle{position:absolute;inset:0;z-index:5;display:grid;place-items:center;text-align:center;padding:20px;background:rgba(10,17,41,.55);color:var(--cream)}
+  .catch-idle p{margin:0 0 14px;font-size:16px;max-width:420px;line-height:1.65;color:rgba(253,246,233,.85)}
+  .catch-idle .big{font-family:"Playfair Display",serif;font-size:28px;display:block;margin-bottom:6px;color:var(--cream)}
+  .falling{position:absolute;z-index:2;width:52px;height:52px;border:0;border-radius:50%;background:rgba(255,255,255,.96);display:grid;place-items:center;padding:0;box-shadow:0 6px 16px rgba(0,0,0,.3);touch-action:manipulation;-webkit-tap-highlight-color:transparent;cursor:pointer}
+  .falling svg{width:34px;height:34px}
+  .caught-pop{position:absolute;z-index:4;font-weight:800;color:var(--gold-3);font-size:18px;pointer-events:none;text-shadow:0 2px 6px rgba(0,0,0,.5);animation:catchRise .6s ease forwards}
+  @keyframes catchRise{from{opacity:1;transform:translateY(0)}to{opacity:0;transform:translateY(-34px)}}
+  @media (prefers-reduced-motion: reduce){.caught-pop{animation:none}}
+  .catch-reveal{margin-top:16px;background:rgba(11,16,38,.55);border:1px solid var(--card-border);border-radius:18px;padding:20px 22px}
+  .catch-reveal:empty{display:none}
+  .catch-reveal .label{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--gold-2);margin:0 0 8px}
+  .catch-reveal p:last-child{margin:0;color:rgba(253,246,233,.92);line-height:1.7;font-size:16px}
+
+  @media(max-width:560px){.catch-arena{height:320px}}
+
+  /* ---------- final surprise — Style 2 "Lantern Glow", exactly as sampled ---------- */
+  .final-s2{position:relative;text-align:center;border:1px solid var(--card-border);border-radius:26px;box-shadow:var(--shadow);padding:clamp(38px,6vw,56px) 24px clamp(34px,5vw,48px);overflow:hidden;isolation:isolate;
+    background:radial-gradient(420px 260px at 50% 42%,rgba(247,201,72,.32),transparent 68%),linear-gradient(180deg,#0c1528,#1a2c4e)}
+  .final-s2 .spark{position:absolute;color:#f7dc8f;font-size:13px;opacity:.8;z-index:1;animation:finalTwinkle 3.2s ease-in-out infinite;line-height:1}
+  @keyframes finalTwinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}
+  @media (prefers-reduced-motion: reduce){.final-s2 .spark{animation:none}}
+  .final-s2 .lantern-art{width:64px;height:82px;filter:drop-shadow(0 0 22px rgba(247,201,72,.65));position:relative;z-index:2}
+  .final-s2 .hb{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(24px,3.6vw,30px);color:#ffe9a8;margin:14px 0 0;position:relative;z-index:2;line-height:1.3}
+  .final-s2 .name{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:clamp(38px,6vw,52px);color:#fff6dd;line-height:1.1;margin:0;position:relative;z-index:2;text-shadow:0 0 26px rgba(247,201,72,.45)}
+  .final-s2 .sub{font-family:Georgia,"Times New Roman",serif;font-size:15.5px;color:rgba(253,246,233,.72);font-style:italic;margin:10px 0 0;position:relative;z-index:2}
+  .final-s2 .dua{font-family:Georgia,"Times New Roman",serif;font-size:13px;color:rgba(253,246,233,.55);margin:8px 0 0;position:relative;z-index:2}
+  .final-s2 .note-block{max-width:420px;margin:56px auto 18px;padding:20px 22px;border:1px solid rgba(247,220,143,.4);border-radius:14px;background:rgba(255,233,168,.08);position:relative;z-index:2}
+  .final-s2 .note-block p{font-family:"Playfair Display",Georgia,serif;font-size:19px;font-style:italic;color:#fff6dd;margin:0;line-height:1.45}
+
+  footer{text-align:center;color:rgba(253,246,233,.5);font-size:13px;padding:28px 0 6px;border-top:1px solid var(--card-border);margin-top:52px}
+  footer b{color:var(--gold-2);font-weight:800}
+
+  @keyframes riseIn{from{opacity:.01;transform:translateY(12px)}to{opacity:1;transform:none}}
+  .reveal{animation:riseIn .7s ease both}
+  @media (prefers-reduced-motion: reduce){.reveal{animation:none}}
+
+  /* ---------- step-by-step pages ---------- */
+  .page{display:none}
+  .page.active{display:block;animation:pageIn .6s ease both}
+  @keyframes pageIn{from{opacity:.01;transform:translateY(16px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion: reduce){.page.active{animation:none}}
+  section.page{margin-top:30px}
+  .divider{display:none}
+  .stepbar{position:sticky;top:10px;z-index:20;display:flex;align-items:center;gap:10px;background:rgba(11,16,38,.85);border:1px solid var(--card-border);border-radius:999px;padding:7px 9px;backdrop-filter:blur(8px);box-shadow:var(--shadow-sm);margin-top:14px}
+  .step-back{appearance:none;cursor:pointer;background:rgba(253,246,233,.06);border:1px solid var(--card-border);color:var(--cream);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:800;min-height:40px;display:none;white-space:nowrap}
+  .step-back.show{display:block}
+  .step-spacer{display:none;width:80px;flex:none}
+  .step-spacer.show{display:block}
+  .step-back:hover{border-color:var(--gold-2)}
+  .step-mid{flex:1;text-align:center;min-width:0}
+  .step-label{display:block;font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .step-dots{display:flex;gap:2px;justify-content:center;margin-top:2px}
+  .step-dot{width:22px;height:22px;border:0;padding:0;background:transparent;display:grid;place-items:center;cursor:default;border-radius:50%}
+  .step-dot::before{content:"";width:8px;height:8px;border-radius:50%;background:rgba(253,246,233,.18);transition:background .3s, box-shadow .3s}
+  .step-dot.unlocked{cursor:pointer}
+  .step-dot.unlocked::before{background:rgba(238,194,94,.45)}
+  .step-dot.current::before{background:var(--gold-2);box-shadow:0 0 0 3px rgba(238,194,94,.2)}
+  .step-count{font-size:12px;font-weight:800;color:rgba(253,246,233,.65);min-width:40px;text-align:right;white-space:nowrap}
+  @media(max-width:480px){.step-count{display:none}}
+  .page-next{display:flex;justify-content:center;margin-top:26px}
+  .next-ready{animation:pulseGold 1.6s ease-in-out infinite}
+  @keyframes pulseGold{0%,100%{box-shadow:0 12px 26px rgba(201,154,46,.32)}50%{box-shadow:0 12px 36px rgba(238,194,94,.7)}}
+  @media (prefers-reduced-motion: reduce){.next-ready{animation:none}}
+
+  canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:50}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<audio id="birthdayAudio" src="assets/birthday-song.mp3" loop preload="auto" playsinline></audio>
+<button class="mute-btn" id="muteBtn" type="button" aria-label="Mute birthday song" aria-pressed="false">
+  <svg class="icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18 6a8.5 8.5 0 0 1 0 12"/></svg>
+  <svg class="icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor" stroke="none"/><line x1="16" y1="9" x2="22" y2="15"/><line x1="22" y1="9" x2="16" y2="15"/></svg>
+</button>
+<button class="song-start-btn" id="songStartBtn" type="button" aria-label="Play the birthday song">♪ Play the song</button>
+<div class="moon-bg" aria-hidden="true"><span class="moon"></span><span class="cloud a"></span><span class="cloud b"></span><span class="cloud c"></span><span class="fall f1"></span><span class="fall f2"></span><span class="fall f3"></span><span class="fall f4"></span><span class="fall f5"></span><span class="fall f6"></span></div>
+<div class="stars-bg" id="starsBg" aria-hidden="true"></div>
+<div class="shooting" id="shootingStar" style="top:12%;right:-40px" aria-hidden="true"></div>
+
+<div class="wrap">
+
+  <!-- STEP BAR -->
+  <div class="stepbar">
+    <button class="step-back" id="stepBack" type="button">← Back</button>
+    <span class="step-spacer show" id="stepSpacer" aria-hidden="true"></span>
+    <div class="step-mid">
+      <span class="step-label" id="stepLabel">Welcome</span>
+      <div class="step-dots" id="stepDots"></div>
+    </div>
+    <span class="step-count" id="stepCount"></span>
+  </div>
+
+  <!-- COVER -->
+  <header class="cover page active" data-name="Welcome">
+    <p class="coming-line">FARIA — A LITTLE SURPRISE IS COMING FOR YOU</p>
+    <div class="countdown" id="countdownBox">
+      <h3>Counting down to December 6</h3>
+      <div class="units">
+        <div class="unit"><b id="cd-days">—</b><span>Days</span></div>
+        <div class="unit"><b id="cd-hours">—</b><span>Hours</span></div>
+        <div class="unit"><b id="cd-mins">—</b><span>Minutes</span></div>
+        <div class="unit"><b id="cd-secs">—</b><span>Seconds</span></div>
+      </div>
+      <p class="note">Come back on December 6 — this page will open on its own.</p>
+    </div>
+  </header>
+
+  <!-- CAKE -->
+  <section class="reveal page" data-name="The Cake" style="margin-top:34px">
+    <div class="panel cake-panel">
+      <div class="cake-greeting">
+        <p class="greet">Happy Birthday, <em>Faria</em></p>
+        <p class="greet-sub">have the happiest of birthdays ✦</p>
+      </div>
+      <h2>Six candles,<br><em>one quiet wish</em></h2>
+      <p>Six candles for December 6. Blow them out one by one, make a wish when the last one goes out — and then cut the cake and enjoy your day.</p>
+      <ul class="cake-wishes">
+        <li><b>Good health &amp; happiness</b>May Allah bless you with good health and happiness, today and all year.</li>
+        <li><b>Peace &amp; success</b>May this year bring you peace and success, and many more reasons to smile.</li>
+        <li><b>Dreams come true</b>May the doors you have waited for finally open, and may your hard work be noticed.</li>
+      </ul>
+      <p class="how-to">✦ Blow out the candles, make a wish — then cut the cake.</p>
+      <div class="cake-stage">
+        <div class="cake-glow" id="cakeGlow" aria-hidden="true"></div>
+        <svg class="cake-svg" viewBox="0 0 360 268" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Birthday cake with six candles">
+          <defs>
+            <radialGradient id="flameHalo" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#f6b93b" stop-opacity=".55"/>
+              <stop offset="55%" stop-color="#f6b93b" stop-opacity=".22"/>
+              <stop offset="100%" stop-color="#f6b93b" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="flameBody" cx="50%" cy="78%" r="68%">
+              <stop offset="0%" stop-color="#fff3b0"/>
+              <stop offset="35%" stop-color="#ffd23e"/>
+              <stop offset="72%" stop-color="#f39c2c"/>
+              <stop offset="100%" stop-color="#e2701d"/>
+            </radialGradient>
+          </defs>
+          <g id="smokes">
+            <path class="smoke" data-smoke="0" d="M90 62 q-3 -6 0 -10 q3 -4 0 -8"/>
+            <path class="smoke" data-smoke="1" d="M126 56 q-3 -5 0 -8 q3 -3 0 -6"/>
+            <path class="smoke" data-smoke="2" d="M162 62 q-3 -6 0 -10 q3 -4 0 -8"/>
+            <path class="smoke" data-smoke="3" d="M198 56 q-3 -5 0 -8 q3 -3 0 -6"/>
+            <path class="smoke" data-smoke="4" d="M234 62 q-3 -6 0 -10 q3 -4 0 -8"/>
+            <path class="smoke" data-smoke="5" d="M270 56 q-3 -5 0 -8 q3 -3 0 -6"/>
+          </g>
+          <g id="flameGroup">
+            <g class="flame" data-flame="0" style="animation-delay:-.1s"><circle cx="90" cy="76" r="16" fill="url(#flameHalo)"/><rect x="89" y="83" width="2" height="5" rx="1" fill="#5a3a1a"/><path d="M90 88 C83 82 84 74 90 65 C96 74 97 82 90 88 Z" fill="url(#flameBody)"/><path d="M90 86 C86.5 81 87 77.5 90 73 C93 77.5 93.5 81 90 86 Z" fill="#fff7d6"/></g>
+            <g class="flame" data-flame="1" style="animation-delay:-.45s"><circle cx="126" cy="70" r="16" fill="url(#flameHalo)"/><rect x="125" y="77" width="2" height="5" rx="1" fill="#5a3a1a"/><path d="M126 82 C119 76 120 68 126 59 C132 68 133 76 126 82 Z" fill="url(#flameBody)"/><path d="M126 80 C122.5 75 123 71.5 126 67 C129 71.5 129.5 75 126 80 Z" fill="#fff7d6"/></g>
+            <g class="flame" data-flame="2" style="animation-delay:-.7s"><circle cx="162" cy="76" r="16" fill="url(#flameHalo)"/><rect x="161" y="83" width="2" height="5" rx="1" fill="#5a3a1a"/><path d="M162 88 C155 82 156 74 162 65 C168 74 169 82 162 88 Z" fill="url(#flameBody)"/><path d="M162 86 C158.5 81 159 77.5 162 73 C165 77.5 165.5 81 162 86 Z" fill="#fff7d6"/></g>
+            <g class="flame" data-flame="3" style="animation-delay:-.25s"><circle cx="198" cy="70" r="16" fill="url(#flameHalo)"/><rect x="197" y="77" width="2" height="5" rx="1" fill="#5a3a1a"/><path d="M198 82 C191 76 192 68 198 59 C204 68 205 76 198 82 Z" fill="url(#flameBody)"/><path d="M198 80 C194.5 75 195 71.5 198 67 C201 71.5 201.5 75 198 80 Z" fill="#fff7d6"/></g>
+            <g class="flame" data-flame="4" style="animation-delay:-.85s"><circle cx="234" cy="76" r="16" fill="url(#flameHalo)"/><rect x="233" y="83" width="2" height="5" rx="1" fill="#5a3a1a"/><path d="M234 88 C227 82 228 74 234 65 C240 74 241 82 234 88 Z" fill="url(#flameBody)"/><path d="M234 86 C230.5 81 231 77.5 234 73 C237 77.5 237.5 81 234 86 Z" fill="#fff7d6"/></g>
+            <g class="flame" data-flame="5" style="animation-delay:-.55s"><circle cx="270" cy="70" r="16" fill="url(#flameHalo)"/><rect x="269" y="77" width="2" height="5" rx="1" fill="#5a3a1a"/><path d="M270 82 C263 76 264 68 270 59 C276 68 277 76 270 82 Z" fill="url(#flameBody)"/><path d="M270 80 C266.5 75 267 71.5 270 67 C273 71.5 273.5 75 270 80 Z" fill="#fff7d6"/></g>
+          </g>
+          <g id="flameHits">
+            <circle class="flame-hit" data-hit="0" cx="90" cy="76" r="22"/>
+            <circle class="flame-hit" data-hit="1" cx="126" cy="70" r="22"/>
+            <circle class="flame-hit" data-hit="2" cx="162" cy="76" r="22"/>
+            <circle class="flame-hit" data-hit="3" cx="198" cy="70" r="22"/>
+            <circle class="flame-hit" data-hit="4" cx="234" cy="76" r="22"/>
+            <circle class="flame-hit" data-hit="5" cx="270" cy="70" r="22"/>
+          </g>
+          <rect x="86" y="88" width="8" height="24" rx="3" fill="#e8a090"/>
+          <rect x="122" y="82" width="8" height="30" rx="3" fill="#c99a2e"/>
+          <rect x="158" y="88" width="8" height="24" rx="3" fill="#8fa382"/>
+          <rect x="194" y="82" width="8" height="30" rx="3" fill="#e8a090"/>
+          <rect x="230" y="88" width="8" height="24" rx="3" fill="#c99a2e"/>
+          <rect x="266" y="82" width="8" height="30" rx="3" fill="#8fa382"/>
+          <rect x="60" y="110" width="240" height="54" rx="10" fill="#fff7ec"/>
+          <path d="M60 122c13 10 22-5 34 4s21-5 34 4 21-5 34 4 21-5 34 4 20-4 32-5v-12a10 10 0 0 0-10-11H70a10 10 0 0 0-10 12z" fill="#c17a6b"/>
+          <circle cx="96" cy="146" r="4.5" fill="#c99a2e"/><circle cx="150" cy="152" r="4.5" fill="#c17a6b"/><circle cx="204" cy="146" r="4.5" fill="#8fa382"/><circle cx="258" cy="152" r="4.5" fill="#c99a2e"/>
+          <rect x="30" y="164" width="300" height="68" rx="11" fill="#f3ddd0"/>
+          <path d="M30 178c15 11 25-6 40 5s25-6 40 5 25-6 40 5 25-6 40 5 24-5 38 5 18-3 24-6v-13a4 4 0 0 0-4-4H34a4 4 0 0 0-4 4z" fill="#b96a3b" opacity=".85"/>
+          <circle cx="72" cy="206" r="5" fill="#c99a2e"/><circle cx="122" cy="214" r="5" fill="#c17a6b"/><circle cx="172" cy="206" r="5" fill="#8fa382"/><circle cx="222" cy="214" r="5" fill="#c99a2e"/><circle cx="272" cy="206" r="5" fill="#c17a6b"/><circle cx="308" cy="214" r="5" fill="#8fa382"/>
+          <ellipse cx="180" cy="252" rx="142" ry="9" fill="#000" opacity=".25"/>
+          <rect x="14" y="234" width="332" height="10" rx="5" fill="#e9d9c8"/>
+        </svg>
+      </div>
+      <p class="cake-status" id="cakeStatus">6 candles still glowing</p>
+      <div class="make-wish" id="makeWish">
+        <p class="mw-big">Make a wish…</p>
+        <p class="mw-small">May it all come true, Faria ✦</p>
+        <p class="mw-cut">Now cut the cake, Faria — happy birthday!</p>
+      </div>
+      <div class="cake-actions">
+        <button class="btn btn-gold" id="holdBlowBtn" type="button">Press &amp; Hold to Blow</button>
+        <button class="btn btn-ghost" id="relightBtn" type="button" style="display:none">Light Them Again</button>
+      </div>
+      <p class="hold-hint">Tip: you can also tap each flame directly — one by one works just as well. Once they are all out, it is time to cut the cake.</p>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true">✦</div>
+
+  <!-- SIX STARS -->
+  <section id="stars" class="reveal page" data-name="The Letter F">
+    <div class="sec-head">
+      <div>
+        <p class="kicker">✦ The letter F — strong resolve</p>
+        <h2>The letter F,<br>lit <em>one star at a time</em></h2>
+      </div>
+      <p>Six dots for the sixth of December, laid out like a phone's pattern lock. Tap each dot to light it — a glowing line traces between them and draws the letter F: one straight, standing line with two clear strokes, a sign of strong resolve and a clear path. Every light holds one small, sincere wish for you.</p>
+    </div>
+    <p class="how-to">✦ Tap each dot — the glowing line traces the letter F, like drawing a pattern.</p>
+    <div class="panel">
+      <div class="constellation-sky">
+        <svg viewBox="0 0 640 300" role="group" aria-label="Six dots to tap and light, tracing the letter F like a phone pattern">
+          <line class="c-line" id="line1" style="--len:160" x1="383" y1="154" x2="223" y2="154"/>
+          <line class="c-line" id="line2" style="--len:114" x1="223" y1="154" x2="223" y2="268"/>
+          <line class="c-line" id="line3" style="--len:236" x1="223" y1="268" x2="223" y2="32"/>
+          <line class="c-line" id="line4" style="--len:97" x1="223" y1="32" x2="320" y2="32"/>
+          <line class="c-line" id="line5" style="--len:97" x1="320" y1="32" x2="417" y2="32"/>
+          <g class="c-star" data-star="0" tabindex="0" role="button" aria-label="Light star one">
+            <circle class="halo" cx="383" cy="154" r="30"/>
+            <circle class="ring" cx="383" cy="154" r="14.5"/>
+            <circle class="core" cx="383" cy="154" r="6.5"/>
+          </g>
+          <g class="c-star" data-star="1" tabindex="0" role="button" aria-label="Light star two">
+            <circle class="halo" cx="223" cy="154" r="30"/>
+            <circle class="ring" cx="223" cy="154" r="14.5"/>
+            <circle class="core" cx="223" cy="154" r="6.5"/>
+          </g>
+          <g class="c-star" data-star="2" tabindex="0" role="button" aria-label="Light star three">
+            <circle class="halo" cx="223" cy="268" r="30"/>
+            <circle class="ring" cx="223" cy="268" r="14.5"/>
+            <circle class="core" cx="223" cy="268" r="6.5"/>
+          </g>
+          <g class="c-star" data-star="3" tabindex="0" role="button" aria-label="Light star four">
+            <circle class="halo" cx="223" cy="32" r="30"/>
+            <circle class="ring" cx="223" cy="32" r="14.5"/>
+            <circle class="core" cx="223" cy="32" r="6.5"/>
+          </g>
+          <g class="c-star" data-star="4" tabindex="0" role="button" aria-label="Light star five">
+            <circle class="halo" cx="320" cy="32" r="30"/>
+            <circle class="ring" cx="320" cy="32" r="14.5"/>
+            <circle class="core" cx="320" cy="32" r="6.5"/>
+          </g>
+          <g class="c-star" data-star="5" tabindex="0" role="button" aria-label="Light star six">
+            <circle class="halo" cx="417" cy="32" r="30"/>
+            <circle class="ring" cx="417" cy="32" r="14.5"/>
+            <circle class="core" cx="417" cy="32" r="6.5"/>
+          </g>
+        </svg>
+      </div>
+      <p class="star-progress" id="starProgress">0 of 6 lights lit</p>
+      <div class="wish-display" aria-live="polite">
+        <p class="w-title" id="wishTitle">Tap the first dot…</p>
+        <p id="wishText">Each of the six dots holds one short wish. Light them in any order — as they light up, a glowing line traces between them into the letter F, like a pattern drawn on a phone.</p>
+      </div>
+      <p class="constellation-done" id="constellationDone">The letter F is complete — all six wishes are yours. May Allah bless you with strong resolve, a clear path, and success at every step. ✦</p>
+    </div>
+  </section>
+
+  <!-- LETTER -->
+  <section id="note" class="reveal page" data-name="A Sealed Letter">
+    <div class="sec-head">
+      <div>
+        <p class="kicker">✦ A short note</p>
+        <h2>Sealed with<br>a <em>golden initial</em></h2>
+      </div>
+      <p>One short letter, written for this day only. Tap the seal to open it — it types itself out, slowly, the way it was written.</p>
+    </div>
+    <p class="how-to">✦ Tap the seal to open it.</p>
+    <div class="letter">
+      <button class="seal-btn" id="sealBtn" type="button" aria-label="Tap the seal to open the letter">F</button>
+      <p class="seal-hint" id="sealHint">Tap the seal to open</p>
+      <div class="dear">Dear Faria,</div>
+      <p class="typed" id="typedLetter" aria-live="polite">Your letter is still sealed. Tap the golden seal above whenever you're ready — there is no hurry.</p>
+      <div class="sign" id="letterSign"><div class="line"></div><span>— with warm wishes</span></div>
+      <div class="letter-cta" id="letterCta" style="display:none">
+        <button class="btn btn-paper" id="saveCardBtn" type="button">Save This Note as a Card</button>
+        <button class="btn btn-gold next-btn" id="letterNextBtn" type="button">Open the Next Surprise ✦</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOUQUET -->
+  <section class="reveal page" data-name="The Bouquet">
+    <div class="panel bouquet-panel">
+      <h2>One more small thing —<br><em>a bouquet that never wilts</em></h2>
+      <p>No flowers were delivered and none were needed. Tap each bud below and watch it bloom — these ones stay in bloom for as long as the page does.</p>
+      <p class="how-to">✦ Tap each flower to make it bloom.</p>
+      <div class="bouquet-stage">
+       <div class="bouquet-wrap">
+        <svg viewBox="0 0 320 250" aria-hidden="true">
+          <path d="M160 246 C156 200 148 168 128 138" stroke="#7a8b6f" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M160 246 C160 198 160 160 160 128" stroke="#7a8b6f" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M160 246 C164 200 172 168 192 138" stroke="#7a8b6f" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M160 246 C150 206 132 182 104 162" stroke="#7a8b6f" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M160 246 C170 206 188 182 216 162" stroke="#7a8b6f" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M146 196 q-20 -6 -24 -24 q20 2 24 24z" fill="#7a8b6f" opacity=".85"/>
+          <path d="M174 196 q20 -6 24 -24 q-20 2 -24 24z" fill="#7a8b6f" opacity=".85"/>
+          <path d="M138 246 h44 l-6 0 h-32z" fill="#c99a2e"/>
+          <path d="M144 232 h32 l4 14 h-40z" fill="#eec25e"/>
+          <g class="bloom" data-bloom="0" transform="translate(128 118)"><circle class="bloom-hit" cx="0" cy="0" r="32"/>
+            <g class="petals"><circle cx="0" cy="-15" r="11" fill="#eec25e"/><circle cx="14" cy="-5" r="11" fill="#ffd97a"/><circle cx="9" cy="12" r="11" fill="#eec25e"/><circle cx="-9" cy="12" r="11" fill="#ffd97a"/><circle cx="-14" cy="-5" r="11" fill="#eec25e"/><circle cx="0" cy="0" r="7" fill="#fff3d6"/></g>
+            <ellipse class="bud" cx="0" cy="0" rx="8" ry="12" fill="#a8823c"/>
+          </g>
+          <g class="bloom" data-bloom="1" transform="translate(160 106)"><circle class="bloom-hit" cx="0" cy="0" r="32"/>
+            <g class="petals"><circle cx="0" cy="-16" r="12" fill="#fdf6e9"/><circle cx="15" cy="-5" r="12" fill="#f7ead0"/><circle cx="10" cy="13" r="12" fill="#fdf6e9"/><circle cx="-10" cy="13" r="12" fill="#f7ead0"/><circle cx="-15" cy="-5" r="12" fill="#fdf6e9"/><circle cx="0" cy="0" r="7.5" fill="#eec25e"/></g>
+            <ellipse class="bud" cx="0" cy="0" rx="8" ry="12" fill="#a8823c"/>
+          </g>
+          <g class="bloom" data-bloom="2" transform="translate(192 118)"><circle class="bloom-hit" cx="0" cy="0" r="32"/>
+            <g class="petals"><circle cx="0" cy="-15" r="11" fill="#eec25e"/><circle cx="14" cy="-5" r="11" fill="#ffd97a"/><circle cx="9" cy="12" r="11" fill="#eec25e"/><circle cx="-9" cy="12" r="11" fill="#ffd97a"/><circle cx="-14" cy="-5" r="11" fill="#eec25e"/><circle cx="0" cy="0" r="7" fill="#fff3d6"/></g>
+            <ellipse class="bud" cx="0" cy="0" rx="8" ry="12" fill="#a8823c"/>
+          </g>
+          <g class="bloom" data-bloom="3" transform="translate(100 148)"><circle class="bloom-hit" cx="0" cy="0" r="32"/>
+            <g class="petals"><circle cx="0" cy="-13" r="10" fill="#fdf6e9"/><circle cx="12" cy="-4" r="10" fill="#f7ead0"/><circle cx="8" cy="10" r="10" fill="#fdf6e9"/><circle cx="-8" cy="10" r="10" fill="#f7ead0"/><circle cx="-12" cy="-4" r="10" fill="#fdf6e9"/><circle cx="0" cy="0" r="6.5" fill="#eec25e"/></g>
+            <ellipse class="bud" cx="0" cy="0" rx="7" ry="11" fill="#a8823c"/>
+          </g>
+          <g class="bloom" data-bloom="4" transform="translate(220 148)"><circle class="bloom-hit" cx="0" cy="0" r="32"/>
+            <g class="petals"><circle cx="0" cy="-13" r="10" fill="#fdf6e9"/><circle cx="12" cy="-4" r="10" fill="#f7ead0"/><circle cx="8" cy="10" r="10" fill="#fdf6e9"/><circle cx="-8" cy="10" r="10" fill="#f7ead0"/><circle cx="-12" cy="-4" r="10" fill="#fdf6e9"/><circle cx="0" cy="0" r="6.5" fill="#eec25e"/></g>
+            <ellipse class="bud" cx="0" cy="0" rx="7" ry="11" fill="#a8823c"/>
+          </g>
+        </svg>
+        <button class="bloom-btn" type="button" data-bloom-btn="0" aria-label="Bloom flower one" style="left:40%;top:47.2%"></button>
+        <button class="bloom-btn" type="button" data-bloom-btn="1" aria-label="Bloom flower two" style="left:50%;top:42.4%"></button>
+        <button class="bloom-btn" type="button" data-bloom-btn="2" aria-label="Bloom flower three" style="left:60%;top:47.2%"></button>
+        <button class="bloom-btn" type="button" data-bloom-btn="3" aria-label="Bloom flower four" style="left:31.25%;top:59.2%"></button>
+        <button class="bloom-btn" type="button" data-bloom-btn="4" aria-label="Bloom flower five" style="left:68.75%;top:59.2%"></button>
+       </div>
+      </div>
+      <p class="bouquet-status" id="bouquetStatus">0 of 5 flowers in bloom</p>
+      <p class="bouquet-note" id="bouquetNote">In full bloom — and staying that way. ✦</p>
+    </div>
+  </section>
+
+  <!-- YEAR AHEAD -->
+  <section class="reveal page" data-name="The Year Ahead">
+    <div class="sec-head">
+      <div>
+        <p class="kicker">✦ The year ahead</p>
+        <h2>Twelve months,<br>twelve <em>small hopes</em></h2>
+      </div>
+      <p>Not a look back — a look forward. One quiet hope for each month of your new year, starting where it should: December.</p>
+    </div>
+    <p class="how-to">✦ Read one small hope for each month, then open the last surprise.</p>
+    <div class="months">
+      <div class="month first"><h3>December</h3><p>A birthday that feels truly special — and a calm, happy end to the year.</p></div>
+      <div class="month"><h3>January</h3><p>A fresh start that really feels fresh, with energy for the things that matter to you.</p></div>
+      <div class="month"><h3>February</h3><p>Quiet, easy days, with good people around you.</p></div>
+      <div class="month"><h3>March</h3><p>One small dream finally started — even a single first step counts.</p></div>
+      <div class="month"><h3>April</h3><p>Some good news when you least expect it, right when you need it.</p></div>
+      <div class="month"><h3>May</h3><p>May Allah bless you with good health and strength, and mornings that feel easy.</p></div>
+      <div class="month"><h3>June</h3><p>May the hard work you have done quietly finally get noticed.</p></div>
+      <div class="month"><h3>July</h3><p>Something of your own to celebrate — a small win that is all yours.</p></div>
+      <div class="month"><h3>August</h3><p>Proper rest, with no guilt, and sleep that leaves you feeling fresh.</p></div>
+      <div class="month"><h3>September</h3><p>A door opening that you thought was closed for good.</p></div>
+      <div class="month"><h3>October</h3><p>May Allah bless you with peace about the things you cannot change, and pride in how far you have come.</p></div>
+      <div class="month"><h3>November</h3><p>Good people around you who say thank you — and mean it.</p></div>
+    </div>
+    <div class="page-next"><button class="btn btn-gold next-btn" type="button">Open the Last Surprise ✦</button></div>
+  </section>
+
+  <div class="divider" aria-hidden="true">✦</div>
+
+  <!-- FINALE -->
+  <section id="finalePage" class="reveal page" data-name="The Last Light" style="margin-top:34px">
+    <div class="panel finale-panel">
+      <h2>The last light —<br><em>a lantern for the road ahead</em></h2>
+      <p>One sky lantern, carrying nothing but a wish for your year. Tap it and let it go.</p>
+      <p class="how-to">✦ Tap the lantern to release it, then drag to reveal your final wish.</p>
+      <div class="lantern-stage">
+        <button class="lantern" id="lanternBtn" type="button" aria-label="Release the sky lantern">
+          <svg width="72" height="92" viewBox="0 0 72 92" fill="none">
+            <ellipse cx="36" cy="34" rx="28" ry="32" fill="#f7c948" opacity=".92"/>
+            <ellipse cx="36" cy="34" rx="19" ry="32" fill="#ffd97a" opacity=".8"/>
+            <ellipse cx="36" cy="34" rx="9" ry="32" fill="#fde9a8" opacity=".85"/>
+            <rect x="27" y="64" width="18" height="5" rx="2" fill="#a8741a"/>
+            <ellipse cx="36" cy="74" rx="5" ry="7" fill="#f6b93b"/>
+            <path d="M30 82 h12 M36 82 v6" stroke="#a8741a" stroke-width="1.6"/>
+          </svg>
+        </button>
+      </div>
+      <p class="lantern-hint" id="lanternHint">Tap the lantern to release it</p>
+
+      <div class="scratch-wrap">
+        <p class="scratch-label">Scratch for the last wish</p>
+        <div class="scratch-card">
+          <div class="hidden-wish">
+            <p class="hw-big">Happy Birthday — <em>may the year ahead be kind to you.</em></p>
+            <p class="hw-small">and may December 6 always feel like yours ✦</p>
+          </div>
+          <canvas id="scratchCanvas" aria-label="Scratch card — drag your finger or mouse to reveal the final wish"></canvas>
+        </div>
+      </div>
+
+      <div class="final-close">
+        <p class="big">Once again — <em>happy birthday, Faria.</em><br>May this be your best year yet.</p>
+        <p>This page will stay here whenever you'd like to revisit it — today, or any day after.</p>
+        <div class="hand">— With respect &amp; best wishes</div>
+        <div class="again">
+          <button class="btn btn-gold" id="replayBtn" type="button">Replay the Night Sky ✦</button>
+          <button class="btn btn-ghost" id="celebrateBtn" type="button">One Last Celebration</button>
+        </div>
+      </div>
+    </div>
+    <div class="page-next"><button class="btn btn-gold next-btn" type="button">Catch the Gifts ✦</button></div>
+  </section>
+
+  <!-- CATCH THE GIFTS -->
+  <section id="catchPage" class="reveal page" data-name="Catch the Gifts" style="margin-top:34px">
+    <div class="sec-head">
+      <div>
+        <p class="kicker">✦ One last game</p>
+        <h2>Catch the <em>gifts</em></h2>
+      </div>
+      <p>Forty-seven gifts, stars and confetti will fall from the sky. Catch at least 45 of them before the 30 seconds run out — and the final surprise will open.</p>
+    </div>
+    <p class="how-to">✦ Catch the falling gifts — tap them before they disappear.</p>
+    <div class="panel">
+      <div class="catch-hud">
+        <span class="hud-pill">Time left: <b id="catchTime">30s</b></span>
+        <span class="hud-pill">Drops: <b id="catchDrops">0 / 47</b></span>
+        <span class="hud-pill">Caught: <b id="catchScore">0</b> <span style="color:rgba(253,246,233,.6);font-size:13px">(45 for the surprise)</span></span>
+        <span class="catch-status" id="catchStatus" aria-live="polite">Press Start when you are ready.</span>
+      </div>
+      <div class="catch-arena" id="catchArena" role="group" aria-label="Falling gifts game area">
+        <div class="catch-floor" aria-hidden="true"></div>
+        <div class="catch-idle" id="catchIdle">
+          <div>
+            <span class="big">Ready to catch?</span>
+            <p>Thirty seconds on the clock, and 47 drops in all. Tap the gifts as they fall — catch 45 or more and the final surprise opens.</p>
+            <button class="btn btn-gold" type="button" id="catchStartBtn">Start catching</button>
+          </div>
+        </div>
+      </div>
+      <div class="catch-reveal" id="catchReveal" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- FINAL SURPRISE — Style 2 "Lantern Glow": opens only when 45 or more of the 47 drops are caught -->
+  <section id="finalSurprisePage" class="reveal page" data-name="The Final Surprise" style="margin-top:34px">
+    <div class="final-s2">
+      <span class="spark" style="top:16%;left:20%" aria-hidden="true">✦</span>
+      <span class="spark" style="top:24%;left:80%;animation-delay:-1.4s" aria-hidden="true">✦</span>
+      <span class="spark" style="top:66%;left:12%;animation-delay:-2.2s" aria-hidden="true">✦</span>
+      <svg class="lantern-art" viewBox="0 0 72 92" fill="none" aria-hidden="true">
+        <ellipse cx="36" cy="34" rx="28" ry="32" fill="#f7c948" opacity=".92"/>
+        <ellipse cx="36" cy="34" rx="19" ry="32" fill="#ffd97a" opacity=".8"/>
+        <ellipse cx="36" cy="34" rx="9" ry="32" fill="#fde9a8" opacity=".85"/>
+        <rect x="27" y="64" width="18" height="5" rx="2" fill="#a8741a"/>
+        <ellipse cx="36" cy="74" rx="5" ry="7" fill="#f6b93b"/>
+        <path d="M30 82 h12 M36 82 v6" stroke="#a8741a" stroke-width="1.6"/>
+      </svg>
+      <p class="hb">Happy Birthday,</p>
+      <p class="name">Faria Shahbaz</p>
+      <p class="sub">May this be your best year yet.</p>
+      <p class="dua">May Allah bless you with good health, peace, and happiness.</p>
+      <div class="note-block"><p>han abhi bhi karta hon</p></div>
+    </div>
+  </section>
+
+  <footer><b>✦</b> &nbsp;Made for December 6&nbsp; <b>✦</b></footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- journey progress (stars, cake, letter, scratch) ---- */
+  var journeyDone = {stars:false, cake:false, letter:false, scratch:false};
+  function updateJourney(){
+    var n = Object.keys(journeyDone).filter(function(k){ return journeyDone[k]; }).length;
+    var fill = document.getElementById('journeyFill');
+    var text = document.getElementById('journeyText');
+    if(!fill || !text) return;
+    fill.style.width = (n/4*100)+'%';
+    text.textContent = n+' of 4 moments';
+  }
+
+  /* ---- step-by-step pages: one surprise per page; finishing one opens the next ---- */
+  var pageEls = Array.prototype.slice.call(document.querySelectorAll('.page'));
+  var currentPage = 0, maxPage = 0, advanceTimer = null;
+  var stepBack = document.getElementById('stepBack');
+  var stepLabel = document.getElementById('stepLabel');
+  var stepCount = document.getElementById('stepCount');
+  var stepDots = document.getElementById('stepDots');
+  var dotEls = [];
+  pageEls.forEach(function(el, i){
+    var d = document.createElement('button');
+    d.type = 'button'; d.className = 'step-dot';
+    d.setAttribute('aria-label', 'Go to page ' + (i + 1) + ': ' + (el.getAttribute('data-name') || ''));
+    d.addEventListener('click', function(){ if(i <= maxPage) showPage(i); });
+    stepDots.appendChild(d); dotEls.push(d);
+  });
+  function renderStepbar(){
+    stepLabel.textContent = pageEls[currentPage].getAttribute('data-name') || '';
+    stepCount.textContent = currentPage === 0 ? '' : ('Surprise ' + currentPage + ' of ' + (pageEls.length - 1));
+    stepBack.classList.toggle('show', currentPage > 0);
+    document.getElementById('stepSpacer').classList.toggle('show', currentPage === 0);
+    dotEls.forEach(function(d, i){
+      d.classList.toggle('current', i === currentPage);
+      d.classList.toggle('unlocked', i <= maxPage && i !== currentPage);
+    });
+  }
+  /* ---- birthday song: approved recording, silent on the Welcome/countdown page.
+         It starts exactly when leaving Welcome for the Cake (the December 6
+         auto-advance), from the very beginning, then loops across
+         the remaining pages. The setup lives here, before showPage, so the
+         first page change can never run before the audio element is wired up.
+         preload="auto" alone is only a hint: mobile browsers and in-app
+         webviews routinely defer fetching until the first play(), so the
+         song used to arrive seconds after the Cake page appeared. Fetching
+         starts at once (silently — load() makes no sound), and a watchdog
+         keeps re-issuing play() every 700ms until the song is actually
+         playing, so a blocked attempt or a slow/stalled fetch in an in-app
+         webview can never strand it paused; any tap/keypress retries too.
+         Two things the earlier <audio>-only attempts could not cover, and
+         which kept the song silent on real phones, are fixed here:
+         (1) the watchdog used to return early while document.hidden was
+         true, and some in-app webviews report hidden while visibly on
+         screen — so the retry loop and the fallback button never ran at
+         all there. The hidden gate is gone from every retry path.
+         (2) some webviews refuse the <audio> element outright while a
+         Web Audio buffer started from the same tap will play. So the same
+         file is also fetched and decoded once (silently, on the first
+         tap) and, if the <audio> element is still paused a short moment
+         after a gesture, it is played through Web Audio instead. The two
+         engines never play together: the first <audio> "playing" event
+         stops the Web Audio source, and Web Audio never starts while the
+         <audio> element is playing. If neither engine can obtain the
+         file at all (for example a single downloaded HTML file opened
+         without its assets folder), the fallback button turns into a
+         direct "open the song file" control instead of a dead button.
+         If the song is still paused a short moment after a page past
+         Welcome opens, a small "Play the song" button appears above the
+         mute button — one tap there starts it with a real gesture — and
+         it now stays visible until the song is really playing, instead
+         of hiding on the first (possibly failed) tap. ---- */
+  var songAudio=document.getElementById('birthdayAudio');
+  var muteBtn=document.getElementById('muteBtn');
+  var songShouldPlay=false;   /* past Welcome: the song belongs on */
+  var songEverStarted=false;  /* play() has ever got the song going */
+  var songPrimed=false;
+  var songWatchdog=null;      /* keeps retrying until the song is really playing */
+  var songStartBtn=document.getElementById('songStartBtn');
+  var songNeededSince=0;      /* when playback past Welcome was first owed but stayed paused */
+  var songReloads=0;          /* capped: reloading must never loop forever */
+  var songCtx=null;           /* Web Audio fallback: second playback engine */
+  var songGain=null;
+  var songBuffer=null;        /* decoded copy of the same song file */
+  var songBufferPromise=null;
+  var songBufferFailed=false;
+  var songAudioFailed=false;  /* the <audio> element reported a load error */
+  var songFileMissing=false;  /* neither engine could obtain the file */
+  var webSource=null;
+  var webSongPlaying=false;
+  var webFallbackTimer=null;
+  function isSongPlaying(){
+    return (songAudio && !songAudio.paused) || webSongPlaying;
+  }
+  function updateSongBtnLabel(){
+    if(!songStartBtn) return;
+    var label = songFileMissing ? '♪ Open the song file' : '♪ Play the song';
+    if(songStartBtn.textContent !== label) songStartBtn.textContent = label;
+    songStartBtn.setAttribute('aria-label', songFileMissing ? 'Open the birthday song file' : 'Play the birthday song');
+  }
+  function checkSongMissing(){
+    if(songBufferFailed && songAudioFailed && !songFileMissing){
+      songFileMissing=true;
+      updateSongBtnLabel();
+    }
+    syncSongBtn();
+  }
+  function syncSongBtn(){
+    if(!songStartBtn) return;
+    updateSongBtnLabel();
+    var show = songShouldPlay && currentPage>0 && songAudio && !songAudio.muted &&
+      (songFileMissing || (!isSongPlaying() && songNeededSince && (Date.now()-songNeededSince>600)));
+    songStartBtn.classList.toggle('show', !!show);
+  }
+  function hideSongBtn(){ if(songStartBtn) songStartBtn.classList.remove('show'); }
+  function primeSong(){
+    if(songPrimed || !songAudio) return;
+    songPrimed=true;
+    try{ songAudio.volume=1; songAudio.muted=false; songAudio.load(); }catch(err){}
+    ensureSongBuffer();
+  }
+  /* Web Audio fallback. Creating/resuming the context inside a tap makes
+     no sound by itself, so unlocking it on the Welcome page is silent and
+     keeps the "no audio on Welcome" rule intact; the buffer is only ever
+     started once past Welcome. */
+  function unlockAudioContext(){
+    try{
+      var AC=window.AudioContext || window.webkitAudioContext;
+      if(!AC) return null;
+      if(!songCtx){
+        songCtx=new AC();
+        songGain=songCtx.createGain();
+        songGain.gain.value=1;
+        songGain.connect(songCtx.destination);
+      }
+      if(songCtx.state==='suspended'){
+        var r=songCtx.resume();
+        if(r && r.then){
+          r.then(function(){
+            if(songShouldPlay && currentPage>0) startWebSong();
+          });
+          r.catch(function(){});
+        }
+      }
+      return songCtx;
+    }catch(err){ return null; }
+  }
+  function ensureSongBuffer(){
+    if(songBuffer) return Promise.resolve(songBuffer);
+    if(songBufferPromise) return songBufferPromise;
+    if(typeof fetch!=='function' || !(window.AudioContext || window.webkitAudioContext)){
+      songBufferFailed=true;
+      songBufferPromise=Promise.reject(new Error('no web audio'));
+      songBufferPromise.catch(function(){});
+      return songBufferPromise;
+    }
+    songBufferPromise=fetch('assets/birthday-song.mp3').then(function(resp){
+      if(!resp.ok) throw new Error('song fetch failed');
+      return resp.arrayBuffer();
+    }).then(function(buf){
+      var ctx=unlockAudioContext();
+      if(!ctx) throw new Error('no audio context');
+      return ctx.decodeAudioData(buf);
+    }).then(function(decoded){
+      songBuffer=decoded;
+      return decoded;
+    }).catch(function(err){
+      songBufferFailed=true;
+      checkSongMissing();
+      throw err;
+    });
+    songBufferPromise.catch(function(){});
+    return songBufferPromise;
+  }
+  function startWebSong(){
+    if(!songShouldPlay || currentPage===0 || webSongPlaying) return;
+    if(songAudio && (!songAudio.paused || songAudio.muted)) return;
+    var ctx=unlockAudioContext();
+    if(!ctx || ctx.state!=='running' || !songBuffer || !songGain) return;
+    try{
+      var src=ctx.createBufferSource();
+      src.buffer=songBuffer;
+      src.loop=true;
+      src.connect(songGain);
+      src.onended=function(){ if(webSource===src) webSongPlaying=false; };
+      webSource=src;
+      src.start(0);
+      webSongPlaying=true;
+      songEverStarted=true;
+      songNeededSince=0;
+      hideSongBtn();
+    }catch(err){}
+  }
+  function stopWebSong(){
+    if(webFallbackTimer){ clearTimeout(webFallbackTimer); webFallbackTimer=null; }
+    if(webSource){
+      try{ webSource.onended=null; webSource.stop(); }catch(err){}
+      webSource=null;
+    }
+    webSongPlaying=false;
+  }
+  function scheduleWebFallback(){
+    if(webFallbackTimer) return;
+    webFallbackTimer=setTimeout(function(){
+      webFallbackTimer=null;
+      if(!songShouldPlay || currentPage===0) return;
+      if(songAudio && !songAudio.paused) return;
+      ensureSongBuffer().then(function(){ startWebSong(); }).catch(function(){});
+    }, 600);
+  }
+  /* play() is safe to call again while an earlier call is still settling:
+     the browser returns the same pending promise instead of aborting it.
+     A single-flight flag could therefore strand the song paused forever
+     when a play() promise never settled (slow/stalled fetch in an in-app
+     webview): every retry returned early and nothing ever re-issued
+     play(). So retries are driven by a watchdog + media events instead.
+     No document.hidden gate here: a tap proves the reader is present, and
+     some in-app webviews report hidden while visibly on screen — gating
+     on it stranded the song paused there. The watchdog interval below
+     likewise runs regardless of document.hidden. Reloading is kept out
+     of the retry path: load() resets the element and aborts a pending
+     play(), which on iOS can keep playback from ever starting. */
+  function tryPlaySong(){
+    if(!songAudio || !songShouldPlay || currentPage===0) return;
+    if(!songAudio.paused) return;
+    var p;
+    try{ p=songAudio.play(); }catch(err){ scheduleWebFallback(); return; }
+    if(p && p.then){
+      /* One chained handler, not .then() plus a separate .catch(): the
+         promise .then() returns would itself reject unhandled on every
+         blocked attempt, spamming the console in the very webviews
+         where playback is blocked. */
+      p.then(function(){ songEverStarted=true; }, function(){ /* blocked or stalled: watchdog / next gesture / Web Audio retries */ scheduleWebFallback(); });
+    }
+  }
+  function armSongWatchdog(){
+    if(songWatchdog) return;
+    songWatchdog=setInterval(function(){
+      /* No document.hidden gate: some in-app webviews report hidden while
+         visibly on screen, and gating on it stranded every retry there.
+         A play() issued while truly hidden is simply rejected and the
+         watchdog retries when the page is visible again. */
+      if(!songShouldPlay || currentPage===0){ hideSongBtn(); return; }
+      if(isSongPlaying()){
+        songNeededSince=0;
+      } else if(!songNeededSince){
+        songNeededSince=Date.now();
+      }
+      syncSongBtn();
+      tryPlaySong();
+    }, 700);
+  }
+  function disarmSongWatchdog(){
+    if(songWatchdog){ clearInterval(songWatchdog); songWatchdog=null; }
+  }
+  function startSong(){
+    if(!songAudio || currentPage===0) return;
+    /* Seeking before metadata is loaded can stall playback on iOS; the
+       song is already at 0 until then, so only rewind once data exists. */
+    if(!songEverStarted && songAudio.readyState>0){ try{ songAudio.currentTime=0; }catch(err){} }
+    songShouldPlay=true;
+    songNeededSince=Date.now();
+    armSongWatchdog();
+    tryPlaySong();
+    scheduleWebFallback();
+  }
+  function stopSongForWelcome(){
+    songShouldPlay=false;
+    disarmSongWatchdog();
+    stopWebSong();
+    songNeededSince=0;
+    hideSongBtn();
+    if(songAudio){
+      if(!songAudio.paused) songAudio.pause();
+      if(songAudio.readyState>0){ try{ songAudio.currentTime=0; }catch(err){} } /* next Cake entry starts from 0 */
+    }
+  }
+  function setMuted(muted){
+    if(songAudio) songAudio.muted=muted;
+    muteBtn.setAttribute('aria-pressed', muted ? 'true' : 'false');
+    muteBtn.setAttribute('aria-label', muted ? 'Unmute birthday song' : 'Mute birthday song');
+    if(muted){ stopWebSong(); songNeededSince=0; hideSongBtn(); }
+    if(!muted && currentPage>0){ songShouldPlay=true; songNeededSince=Date.now(); armSongWatchdog(); tryPlaySong(); scheduleWebFallback(); }
+  }
+  if(songAudio){
+    primeSong();
+    songAudio.addEventListener('canplay', function(){ if(songShouldPlay) tryPlaySong(); });
+    songAudio.addEventListener('canplaythrough', function(){ if(songShouldPlay) tryPlaySong(); });
+    songAudio.addEventListener('loadeddata', function(){ if(songShouldPlay) tryPlaySong(); });
+    songAudio.addEventListener('playing', function(){ songEverStarted=true; songReloads=0; songNeededSince=0; hideSongBtn(); stopWebSong(); });
+    songAudio.addEventListener('pause', function(){
+      if(!songShouldPlay) return;
+      setTimeout(function(){ tryPlaySong(); }, 250);
+    });
+    songAudio.addEventListener('waiting', function(){ if(songShouldPlay) tryPlaySong(); });
+    songAudio.addEventListener('stalled', function(){
+      if(!songShouldPlay) return;
+      setTimeout(function(){ tryPlaySong(); }, 500);
+      scheduleWebFallback();
+    });
+    songAudio.addEventListener('error', function(){
+      songAudioFailed=true;
+      checkSongMissing();
+      if(!songShouldPlay) return;
+      /* A failed fetch gets at most two reloads; beyond that the watchdog
+         and the on-screen song button keep retrying play() instead. */
+      if(songReloads<2){
+        songReloads++;
+        try{ songAudio.load(); }catch(err){}
+      }
+      setTimeout(function(){ tryPlaySong(); }, 500);
+      scheduleWebFallback();
+    });
+  }
+  if(muteBtn){
+    muteBtn.addEventListener('click',function(){
+      setMuted(muteBtn.getAttribute('aria-pressed')!=='true');
+    });
+  }
+  if(songStartBtn){
+    songStartBtn.addEventListener('click',function(){
+      /* Missing-file mode: neither engine could obtain the song, so open
+         the song file itself in a new tab, where the browser's own media
+         player can play it. Otherwise this tap is the real gesture both
+         engines need: unmute, try the <audio> element, and arm the
+         Web Audio fallback. The button is NOT hidden here — it hides
+         only once the song is really playing, so a failed tap leaves it
+         in place for another tap. */
+      if(songFileMissing){
+        try{ window.open(songAudio && songAudio.currentSrc ? songAudio.currentSrc : 'assets/birthday-song.mp3', '_blank', 'noopener'); }catch(err){}
+        return;
+      }
+      unlockAudioContext();
+      setMuted(false);
+      songShouldPlay=true;
+      songNeededSince=Date.now();
+      armSongWatchdog();
+      tryPlaySong();
+      scheduleWebFallback();
+    });
+  }
+  /* A blocked first attempt (the December 6 auto-advance, with no tap yet) must
+     start on the very next interaction — and a first tap on the Welcome page
+     only primes the silent fetch, it never plays there. */
+  document.addEventListener('pointerdown',function(){
+    primeSong();
+    unlockAudioContext();
+    if(currentPage>0){ songShouldPlay=true; tryPlaySong(); scheduleWebFallback(); }
+  });
+  document.addEventListener('click',function(){
+    primeSong();
+    unlockAudioContext();
+    if(currentPage>0){ songShouldPlay=true; tryPlaySong(); scheduleWebFallback(); }
+  });
+  document.addEventListener('keydown',function(){
+    unlockAudioContext();
+    if(currentPage>0){ songShouldPlay=true; tryPlaySong(); scheduleWebFallback(); }
+  });
+  document.addEventListener('visibilitychange',function(){
+    if(!document.hidden && songShouldPlay){ tryPlaySong(); scheduleWebFallback(); }
+  });
+  function showPage(i){
+    if(i < 0 || i >= pageEls.length) return;
+    if(advanceTimer){ clearTimeout(advanceTimer); advanceTimer = null; }
+    if(typeof pauseCatchGame === 'function'){ pauseCatchGame(currentPage); }
+    pageEls[currentPage].classList.remove('active');
+    currentPage = i;
+    if(i > maxPage) maxPage = i;
+    pageEls[i].classList.add('active');
+    window.scrollTo(0, 0);
+    renderStepbar();
+    if(typeof resumeCatchGame === 'function'){ resumeCatchGame(i); }
+    /* Song rule: never any audio on the Welcome/countdown page. Pausing (and
+       rewinding to the start) when returning to it, and starting only once
+       past it, keeps the timer page silent no matter how it is reached. */
+    if(i === 0){ stopSongForWelcome(); }
+    else{ startSong(); }
+    if(pageEls[i].id === 'finalePage'){
+      requestAnimationFrame(function(){ if(typeof initScratch === 'function' && typeof scratchDone !== 'undefined' && !scratchDone) initScratch(); });
+    }
+  }
+  function scheduleAdvance(ms){
+    if(currentPage >= pageEls.length - 1) return;
+    if(advanceTimer) clearTimeout(advanceTimer);
+    var from = currentPage;
+    advanceTimer = setTimeout(function(){
+      advanceTimer = null;
+      if(currentPage === from) showPage(from + 1);
+    }, ms);
+  }
+  function advanceNow(){ if(currentPage < pageEls.length - 1) showPage(currentPage + 1); }
+  stepBack.addEventListener('click', function(){ showPage(currentPage - 1); });
+  document.querySelectorAll('.next-btn').forEach(function(b){ b.addEventListener('click', advanceNow); });
+  renderStepbar();
+
+  /* ---- twinkling stars background ---- */
+  var starsBg = document.getElementById('starsBg');
+  var starPos = [[8,10],[16,30],[26,7],[38,16],[58,9],[71,14],[84,8],[92,26],[6,52],[94,58],[12,74],[88,80],[46,34],[64,66],[30,88],[78,44]];
+  starPos.forEach(function(p,i){
+    var s=document.createElement('span');
+    s.className='twinkle'; s.textContent = i%3===0 ? '✧' : '✦';
+    s.style.left=p[0]+'%'; s.style.top=p[1]+'%';
+    s.style.fontSize=(9+(i%4)*4)+'px';
+    s.style.animationDelay=(-(i*0.37)%3)+'s';
+    starsBg.appendChild(s);
+  });
+  /* shooting star interlude, occasionally */
+  if(!reduced){
+    var shooter=document.getElementById('shootingStar');
+    setInterval(function(){
+      shooter.classList.remove('go'); void shooter.offsetWidth; shooter.classList.add('go');
+    }, 14000);
+  }
+
+  /* ---- entry is now the countdown: on December 6 the tick below moves to the first surprise on its own ---- */
+
+  /* (Birthday song setup lives above showPage, so the first page change
+     already has the audio wired up; the mute button is wired there too.) */
+
+  /* ---- countdown to Dec 6 ---- */
+  function nextBirthday(){
+    var now=new Date();
+    var y=now.getFullYear();
+    var target=new Date(y,now.getMonth(),now.getDate(),0,0,0);
+    var startOfToday=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+    var startOfBday=new Date(target.getFullYear(),target.getMonth(),target.getDate());
+    if (startOfToday.getTime()===startOfBday.getTime()) return {today:true,target:target};
+    if (now>target) target=new Date(y+1,11,6,0,0,0);
+    return {today:false,target:target};
+  }
+  var box=document.getElementById('countdownBox');
+  var surpriseScheduled=false;
+  function advanceToSurprise(){
+    if(currentPage!==0) return;
+    showPage(1);
+    startSong();
+    burst(60, window.innerWidth/2, window.innerHeight*0.3);
+  }
+  function tick(){
+    var info=nextBirthday();
+    if(info.today){
+      document.getElementById('cd-days').textContent='0';
+      document.getElementById('cd-hours').textContent='00';
+      document.getElementById('cd-mins').textContent='00';
+      document.getElementById('cd-secs').textContent='00';
+      /* December 6 is here: move to the first surprise on its own. */
+      if(!surpriseScheduled){
+        surpriseScheduled=true;
+        setTimeout(advanceToSurprise, 1500);
+      }
+      return;
+    }
+    var diff=info.target-new Date();
+    var days=Math.floor(diff/86400000);
+    var hrs=Math.floor(diff%86400000/3600000);
+    var mins=Math.floor(diff%3600000/60000);
+    var secs=Math.floor(diff%60000/1000);
+    document.getElementById('cd-days').textContent=days;
+    document.getElementById('cd-hours').textContent=String(hrs).padStart(2,'0');
+    document.getElementById('cd-mins').textContent=String(mins).padStart(2,'0');
+    document.getElementById('cd-secs').textContent=String(secs).padStart(2,'0');
+  }
+  tick(); setInterval(tick,1000);
+
+  /* ---- no early access: the journey stays locked until December 6.
+         The countdown above is the only way in — on December 6 it moves to
+         the first surprise on its own. There is deliberately no early-access
+         link and no query-string bypass. ---- */
+
+  /* ---- confetti: gold / cream / navy only, earned by taps ---- */
+  var canvas=document.getElementById('confetti');
+  var ctx=canvas.getContext('2d');
+  var pieces=[], rafId=null;
+  function sizeCanvas(){ canvas.width=window.innerWidth; canvas.height=window.innerHeight; }
+  sizeCanvas(); window.addEventListener('resize',sizeCanvas);
+  var palette=['#c99a2e','#eec25e','#ffd97a','#fdf6e9','#f7ead0','#8fa3e8'];
+  function spawn(x,y,count,spread,up){
+    for(var i=0;i<count;i++){
+      pieces.push({
+        x:x+(Math.random()-0.5)*spread,
+        y:y+(Math.random()-0.5)*spread*0.4,
+        w:6+Math.random()*7, h:8+Math.random()*9,
+        vy:(up? -(2+Math.random()*4) : 2+Math.random()*3),
+        vx:(Math.random()-0.5)*3,
+        rot:Math.random()*Math.PI*2, vr:(Math.random()-0.5)*0.22,
+        color:palette[Math.floor(Math.random()*palette.length)],
+        star:Math.random()<0.3, settled:0
+      });
+    }
+    if(!rafId) animate();
+  }
+  function burst(count,x,y){ if(reduced) return; spawn(x||window.innerWidth/2, (y!=null?y:-20), count, window.innerWidth*0.7, false); }
+  function sideCannons(){
+    if(reduced) return;
+    spawn(10, window.innerHeight*0.75, 45, 30, true);
+    spawn(window.innerWidth-10, window.innerHeight*0.75, 45, 30, true);
+  }
+  function fireworks(){
+    if(reduced) return;
+    var shots=0;
+    var iv=setInterval(function(){
+      spawn(window.innerWidth*(0.2+Math.random()*0.6), window.innerHeight*0.3, 42, 130, true);
+      shots++; if(shots>=4) clearInterval(iv);
+    }, 380);
+  }
+  function animate(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    pieces=pieces.filter(function(p){ return p.y < canvas.height+50 && p.settled < 90; });
+    pieces.forEach(function(p){
+      p.x+=p.vx; p.y+=p.vy; p.vy+=0.045; p.vx*=0.99; p.rot+=p.vr;
+      if(p.y > canvas.height-14){ p.y=canvas.height-14; p.vy=0; p.vx=0; p.vr=0; p.settled++; }
+      ctx.save(); ctx.translate(p.x,p.y); ctx.rotate(p.rot);
+      ctx.fillStyle=p.color;
+      if(p.star){ ctx.font='13px serif'; ctx.textAlign='center'; ctx.fillText('✦',0,4); }
+      else { ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h); }
+      ctx.restore();
+    });
+    if(pieces.length){ rafId=requestAnimationFrame(animate); }
+    else { rafId=null; ctx.clearRect(0,0,canvas.width,canvas.height); }
+  }
+  document.getElementById('celebrateBtn').addEventListener('click',function(){ sideCannons(); fireworks(); });
+
+  /* ---- six-star constellation ---- */
+  var starWishes=[
+    {t:"Light one — for your kindness ✦", x:"You are kind to everyone, even when no one is watching. May Allah bless you with good health and happiness, and give you back all the goodness you give to others."},
+    {t:"Light two — for your smile ✦", x:"You smile so easily, and it makes the people around you feel at ease. May Allah protect you and keep you smiling like this all year."},
+    {t:"Light three — for your strength ✦", x:"Hard days came, and you still kept going, quietly. May this year feel lighter for you."},
+    {t:"Light four — for your dreams ✦", x:"You have worked hard, step by step, for the things you want. May this year bring you peace and success, and may the doors you have waited for finally open."},
+    {t:"Light five — for your peace ✦", x:"May Allah bless you with calm days, good sleep, and a heart that feels free from worry."},
+    {t:"Light six — for your worth ✦", x:"You matter more than you know. May you always have good people around you — people who truly value you."}
+  ];
+  var litStars={};
+  var wishTitle=document.getElementById('wishTitle');
+  var wishText=document.getElementById('wishText');
+  var starProgress=document.getElementById('starProgress');
+  function lightStar(el){
+    var idx=parseInt(el.getAttribute('data-star'),10);
+    if(!litStars[idx]){
+      litStars[idx]=true; el.classList.add('lit');
+      /* connect to the previous star in the chain if it is lit, and to the next if already lit */
+      if(idx>0 && litStars[idx-1]) document.getElementById('line'+idx).classList.add('on');
+      if(idx<5 && litStars[idx+1]) document.getElementById('line'+(idx+1)).classList.add('on');
+      var n=Object.keys(litStars).length;
+      starProgress.textContent=n+' of 6 lights lit';
+      if(n===6){
+        document.getElementById('constellationDone').classList.add('show');
+        journeyDone.stars=true; updateJourney();
+        sideCannons();
+        scheduleAdvance(2200);
+      } else {
+        var r=el.getBoundingClientRect();
+        burst(22, r.left+r.width/2, r.top+r.height/2);
+      }
+    }
+    wishTitle.textContent=starWishes[idx].t;
+    wishText.textContent=starWishes[idx].x;
+  }
+  document.querySelectorAll('.c-star').forEach(function(el){
+    el.addEventListener('click',function(){ lightStar(el); });
+    el.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); lightStar(el); } });
+  });
+
+  /* ---- cake: six candles, tap each or press-and-hold ---- */
+  var flames=document.querySelectorAll('.flame');
+  var smokes=document.querySelectorAll('.smoke');
+  var outCandles={};
+  var cakeStatus=document.getElementById('cakeStatus');
+  var cakeGlow=document.getElementById('cakeGlow');
+  var makeWish=document.getElementById('makeWish');
+  var relightBtn=document.getElementById('relightBtn');
+  var holdBtn=document.getElementById('holdBlowBtn');
+  function candleOut(idx){
+    if(outCandles[idx]) return;
+    outCandles[idx]=true;
+    flames[idx].classList.add('out');
+    var sm=smokes[idx];
+    sm.classList.remove('go'); void sm.getBoundingClientRect(); sm.classList.add('go');
+    var left=6-Object.keys(outCandles).length;
+    if(left>0){
+      cakeStatus.textContent=left+(left===1?' candle':' candles')+' still glowing';
+    } else {
+      cakeStatus.textContent='All six candles are out';
+      cakeGlow.classList.add('off');
+      document.body.style.transition='background 1s';
+      setTimeout(function(){
+        makeWish.classList.add('show');
+        relightBtn.style.display='inline-flex';
+        holdBtn.style.display='none';
+        journeyDone.cake=true; updateJourney();
+        burst(150, window.innerWidth/2, window.innerHeight*0.35);
+        scheduleAdvance(2800);
+      }, reduced ? 60 : 650);
+    }
+  }
+  document.querySelectorAll('.flame-hit').forEach(function(hit){
+    hit.addEventListener('click',function(){ candleOut(parseInt(hit.getAttribute('data-hit'),10)); });
+  });
+  var holdTimer=null;
+  function startHold(){
+    var i=0;
+    holdTimer=setInterval(function(){
+      while(outCandles[i] && i<6) i++;
+      if(i<6){ candleOut(i); i++; } else { clearInterval(holdTimer); holdTimer=null; }
+    }, 190);
+  }
+  function endHold(){ if(holdTimer){ clearInterval(holdTimer); holdTimer=null; } }
+  holdBtn.addEventListener('pointerdown',function(e){ e.preventDefault(); startHold(); });
+  holdBtn.addEventListener('pointerup',endHold);
+  holdBtn.addEventListener('pointerleave',endHold);
+  holdBtn.addEventListener('click',function(){ /* keyboard / assistive tap: blow all */ if(Object.keys(outCandles).length<6 && !holdTimer){ for(var i=0;i<6;i++){ (function(j){ setTimeout(function(){ candleOut(j); }, j*190); })(i); } } });
+  relightBtn.addEventListener('click',function(){
+    outCandles={};
+    flames.forEach(function(f){ f.classList.remove('out'); });
+    makeWish.classList.remove('show');
+    cakeGlow.classList.remove('off');
+    cakeStatus.textContent='6 candles still glowing';
+    relightBtn.style.display='none';
+    holdBtn.style.display='inline-flex';
+  });
+
+  /* ---- letter: wax-seal + typewriter ---- */
+  var letterText="Wishing you a really good birthday — good food, good people around you, and a day that just feels easy.\n\nMay Allah bless you with good health and endless happiness. 🤲✨\nMay Allah fill your heart with peace, your days with ease, and your year with success in everything you do. 🌙\nMay Allah protect you from every worry and sadness, and keep you smiling always. 💛🌸\nMay Allah open the doors you have been waiting for, and grant you even more than you pray for. 🤲🌟\n\nJust wanted December 6 to feel a little brighter. Enjoy your day.";
+  var typedEl=document.getElementById('typedLetter');
+  var sealBtn=document.getElementById('sealBtn');
+  var letterOpened=false;
+  sealBtn.addEventListener('click',function(){
+    if(letterOpened) return;
+    letterOpened=true;
+    sealBtn.classList.add('broken');
+    document.getElementById('sealHint').classList.add('hide');
+    journeyDone.letter=true; updateJourney();
+    if(reduced){ typedEl.textContent=letterText; finishLetter(); return; }
+    typedEl.innerHTML='';
+    var caret=document.createElement('span'); caret.className='caret';
+    var node=document.createTextNode('');
+    typedEl.appendChild(node); typedEl.appendChild(caret);
+    var i=0;
+    var iv=setInterval(function(){
+      i+=2;
+      node.textContent=letterText.slice(0,i);
+      if(i>=letterText.length){ clearInterval(iv); caret.remove(); finishLetter(); }
+    }, 18);
+  });
+  function finishLetter(){
+    document.getElementById('letterSign').classList.add('show');
+    document.getElementById('letterCta').style.display='flex';
+    var nb=document.getElementById('letterNextBtn');
+    if(nb) nb.classList.add('next-ready');
+    scheduleAdvance(30000);
+  }
+  /* saveable typographic keepsake card (words, not photos) */
+  document.getElementById('saveCardBtn').addEventListener('click',function(){
+    var c=document.createElement('canvas'); c.width=1200; c.height=630;
+    var g=c.getContext('2d');
+    g.fillStyle='#0b1026'; g.fillRect(0,0,1200,630);
+    g.strokeStyle='#c99a2e'; g.lineWidth=3; g.strokeRect(36,36,1128,558);
+    g.fillStyle='#eec25e'; g.textAlign='center';
+    g.font='italic 700 64px Georgia, serif';
+    g.fillText('Happy Birthday, Faria', 600, 218);
+    g.fillStyle='#fdf6e9'; g.font='34px Georgia, serif';
+    g.fillText('May the year ahead be kind to you.', 600, 300);
+    g.fillStyle='rgba(253,246,233,.72)'; g.font='26px Georgia, serif';
+    g.fillText('Six lights for December 6,', 600, 392);
+    g.fillText('just good wishes.', 600, 434);
+    g.fillStyle='#eec25e'; g.font='30px Georgia, serif';
+    g.fillText('✦  ✦  ✦', 600, 516);
+    var a=document.createElement('a');
+    a.download='birthday-card-faria.png';
+    a.href=c.toDataURL('image/png');
+    a.click();
+  });
+
+  /* ---- bouquet: tap to bloom ---- */
+  var bloomed={};
+  var bouquetStatus=document.getElementById('bouquetStatus');
+  function bloomFlower(el){
+    var idx=el.getAttribute('data-bloom');
+    if(bloomed[idx]) return;
+    bloomed[idx]=true; el.classList.add('open');
+    var n=Object.keys(bloomed).length;
+    bouquetStatus.textContent=n+' of 5 flowers in bloom';
+    if(n===5){
+      document.getElementById('bouquetNote').classList.add('show');
+      var r=el.getBoundingClientRect();
+      burst(50, r.left+r.width/2, r.top);
+      scheduleAdvance(2200);
+    }
+  }
+  document.querySelectorAll('.bloom-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var g=document.querySelector('.bloom[data-bloom="'+btn.getAttribute('data-bloom-btn')+'"]');
+      if(g){ bloomFlower(g); btn.classList.add('done'); }
+    });
+  });
+
+  /* ---- lantern finale ---- */
+  var lanternBtn=document.getElementById('lanternBtn');
+  var lanternReleased=false;
+  lanternBtn.addEventListener('click',function(){
+    if(lanternReleased) return;
+    lanternReleased=true;
+    lanternBtn.classList.add('risen');
+    document.getElementById('lanternHint').textContent='There it goes — carrying one good wish for your year ✦';
+    setTimeout(function(){ fireworks(); }, reduced ? 100 : 2600);
+  });
+
+  /* ---- scratch card ---- */
+  var sc=document.getElementById('scratchCanvas');
+  var sctx=sc.getContext('2d');
+  var scratchDone=false;
+  function initScratch(){
+    var rect=sc.parentElement.getBoundingClientRect();
+    sc.width=Math.max(280, Math.floor(rect.width));
+    sc.height=Math.max(150, Math.floor(rect.height));
+    var grad=sctx.createLinearGradient(0,0,sc.width,sc.height);
+    grad.addColorStop(0,'#c99a2e'); grad.addColorStop(.5,'#e9c766'); grad.addColorStop(1,'#b3862a');
+    sctx.globalCompositeOperation='source-over';
+    sctx.fillStyle=grad; sctx.fillRect(0,0,sc.width,sc.height);
+    sctx.fillStyle='rgba(60,40,4,.85)';
+    sctx.textAlign='center';
+    sctx.font='800 15px Manrope, sans-serif';
+    sctx.fillText('✦  SCRATCH HERE  ✦', sc.width/2, sc.height/2-8);
+    sctx.font='600 13px Manrope, sans-serif';
+    sctx.fillStyle='rgba(60,40,4,.65)';
+    sctx.fillText('one last wish is underneath', sc.width/2, sc.height/2+20);
+  }
+  initScratch();
+  window.addEventListener('resize',function(){ if(!scratchDone) initScratch(); });
+  var scratching=false;
+  function scratchAt(e){
+    var rect=sc.getBoundingClientRect();
+    var src=(e.touches && e.touches[0]) ? e.touches[0] : e;
+    var x=(src.clientX-rect.left)*(sc.width/rect.width);
+    var y=(src.clientY-rect.top)*(sc.height/rect.height);
+    sctx.globalCompositeOperation='destination-out';
+    sctx.beginPath(); sctx.arc(x,y,26,0,Math.PI*2); sctx.fill();
+  }
+  function checkScratch(){
+    if(scratchDone) return;
+    try{
+      var data=sctx.getImageData(0,0,sc.width,sc.height).data;
+      var clear=0,total=0;
+      for(var i=3;i<data.length;i+=160){ total++; if(data[i]===0) clear++; }
+      if(total && clear/total>0.45){
+        scratchDone=true;
+        sc.classList.add('done');
+        journeyDone.scratch=true; updateJourney();
+        sideCannons();
+      }
+    }catch(err){ /* canvas readback unavailable — leave card scratchable */ }
+  }
+  sc.addEventListener('pointerdown',function(e){ scratching=true; scratchAt(e); });
+  sc.addEventListener('pointermove',function(e){ if(scratching){ scratchAt(e); } });
+  window.addEventListener('pointerup',function(){ if(scratching){ scratching=false; checkScratch(); } });
+  sc.addEventListener('touchstart',function(e){ scratching=true; scratchAt(e); },{passive:true});
+  sc.addEventListener('touchmove',function(e){ if(scratching){ e.preventDefault(); scratchAt(e); } },{passive:false});
+  sc.addEventListener('touchend',function(){ scratching=false; checkScratch(); });
+
+  /* ---- catch the gifts: 30 seconds, 47 drops, with a retry option on
+         the end screen (added on request for this test copy). Exactly 47
+         drops fall in total; tapping one scores a point. Catch 45 or more
+         and the final surprise page (Style 2) opens; catch fewer than 45
+         and the score shows with a Try Again button — the surprise stays
+         locked until a round of 45 or more is caught. The game also ends
+         early once all 47 drops have fallen and been resolved.
+         Leaving the page mid-game pauses it; coming back resumes the
+         round in progress. ---- */
+  var catchArena=document.getElementById('catchArena');
+  var catchIdle=document.getElementById('catchIdle');
+  var catchTimeEl=document.getElementById('catchTime');
+  var catchDropsEl=document.getElementById('catchDrops');
+  var catchScoreEl=document.getElementById('catchScore');
+  var catchStatus=document.getElementById('catchStatus');
+  var catchReveal=document.getElementById('catchReveal');
+  var catchStartBtn=document.getElementById('catchStartBtn');
+  var catchPageIndex=pageEls.indexOf(document.getElementById('catchPage'));
+  var GIFT_SVG='<svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="12" y="26" width="40" height="28" rx="3" fill="#c2576b"/><rect x="28" y="26" width="8" height="28" fill="#e3c26a"/><rect x="9" y="16" width="46" height="11" rx="3" fill="#24315e"/><rect x="28" y="16" width="8" height="11" fill="#e3c26a"/><path d="M32 16c-6-9-17-6-14 1 2 5 9 4 14-1zm0 0c6-9 17-6 14 1-2 5-9 4-14-1z" fill="#e3c26a"/></svg>';
+  var STAR_SVG='<svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M32 6l8.2 17.4L58 26l-13 12.4L48 57 32 48l-16 9 3-18.6L6 26l17.8-2.6L32 6z" fill="#d9a441"/></svg>';
+  var CONFETTI_SVG='<svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="10" y="12" width="17" height="8" rx="2" fill="#eec25e" transform="rotate(20 18 16)"/><rect x="34" y="20" width="17" height="8" rx="2" fill="#8fa3e8" transform="rotate(-18 42 24)"/><rect x="18" y="38" width="17" height="8" rx="2" fill="#fdf6e9" transform="rotate(14 26 42)"/></svg>';
+  var CATCH_TOTAL=47, CATCH_NEED=45;
+  var catchPlaying=false, catchPaused=false, catchPlayed=false, catchEnded=false;
+  var catchScore=0, catchTimeLeft=30, catchSpawned=0;
+  var catchSpawnTimer=null, catchCountTimer=null, catchRafId=null, catchLastTick=0;
+  var catchItems=[];
+  function catchClearItems(){
+    catchItems.forEach(function(it){ if(it.node.parentNode) it.node.parentNode.removeChild(it.node); });
+    catchItems=[];
+  }
+  function catchMaybeFinish(){
+    if(catchPlaying && !catchPaused && catchSpawned>=CATCH_TOTAL && catchItems.length===0) catchEnd();
+  }
+  function catchSpawnItem(){
+    if(!catchPlaying || catchPaused) return;
+    if(catchSpawned>=CATCH_TOTAL){
+      if(catchSpawnTimer){ clearInterval(catchSpawnTimer); catchSpawnTimer=null; }
+      return;
+    }
+    catchSpawned++;
+    if(catchDropsEl) catchDropsEl.textContent=catchSpawned+' / '+CATCH_TOTAL;
+    if(catchSpawned>=CATCH_TOTAL && catchSpawnTimer){ clearInterval(catchSpawnTimer); catchSpawnTimer=null; }
+    var roll=Math.random();
+    var kind = roll < 0.6 ? 'gift' : (roll < 0.85 ? 'star' : 'confetti');
+    var node=document.createElement('button');
+    node.type='button'; node.className='falling';
+    node.setAttribute('aria-label', kind === 'gift' ? 'Catch a gift' : (kind === 'star' ? 'Catch a star' : 'Catch confetti'));
+    node.innerHTML = kind === 'gift' ? GIFT_SVG : (kind === 'star' ? STAR_SVG : CONFETTI_SVG);
+    var arenaW=catchArena.clientWidth;
+    var x=8+Math.random()*Math.max(40, arenaW-68);
+    var speed=90+Math.random()*70;
+    var it={node:node, x:x, y:-60, speed:speed, caught:false};
+    node.style.left=x+'px';
+    node.style.top='-60px';
+    function catchItem(ev){
+      if(!catchPlaying || catchPaused || it.caught) return;
+      it.caught=true;
+      catchScore++;
+      catchScoreEl.textContent=String(catchScore);
+      var pop=document.createElement('span');
+      pop.className='caught-pop'; pop.textContent='+1';
+      pop.style.left=(x+12)+'px';
+      pop.style.top=Math.max(8, it.y)+'px';
+      catchArena.appendChild(pop);
+      setTimeout(function(){ if(pop.parentNode) pop.parentNode.removeChild(pop); }, 620);
+      if(node.parentNode) node.parentNode.removeChild(node);
+      catchItems=catchItems.filter(function(o){ return o!==it; });
+      catchMaybeFinish();
+    }
+    node.addEventListener('pointerdown',function(ev){
+      ev.preventDefault();
+      catchItem(ev);
+    });
+    /* Keyboard activation (Enter/Space) fires click, not pointerdown —
+       so a focused falling gift can be caught from the keyboard too.
+       The per-item guard above keeps a tap to exactly one point. */
+    node.addEventListener('click',function(){ catchItem(); });
+    catchArena.appendChild(node);
+    catchItems.push(it);
+  }
+  function catchTick(now){
+    if(!catchPlaying || catchPaused) return;
+    var dt=Math.min(0.05, (now-catchLastTick)/1000 || 0.016);
+    catchLastTick=now;
+    var h=catchArena.clientHeight;
+    catchItems.slice().forEach(function(it){
+      it.y+=it.speed*dt;
+      it.node.style.top=it.y+'px';
+      if(it.y > h-10){
+        if(it.node.parentNode) it.node.parentNode.removeChild(it.node);
+        catchItems=catchItems.filter(function(o){ return o!==it; });
+      }
+    });
+    if(catchSpawned>=CATCH_TOTAL && catchItems.length===0){ catchEnd(); return; }
+    catchRafId=requestAnimationFrame(catchTick);
+  }
+  function catchCountDown(){
+    catchTimeLeft--;
+    catchTimeEl.textContent=Math.max(0, catchTimeLeft)+'s';
+    if(catchTimeLeft<=0) catchEnd();
+  }
+  function catchEnd(){
+    catchPlaying=false; catchPaused=false; catchEnded=true;
+    if(catchSpawnTimer) clearInterval(catchSpawnTimer);
+    if(catchCountTimer) clearInterval(catchCountTimer);
+    if(catchRafId) cancelAnimationFrame(catchRafId);
+    catchSpawnTimer=null; catchCountTimer=null; catchRafId=null;
+    catchClearItems();
+    catchTimeEl.textContent='0s';
+    if(catchDropsEl) catchDropsEl.textContent=catchSpawned+' / '+CATCH_TOTAL;
+    var won=catchScore>=CATCH_NEED;
+    var label=document.createElement('p'); label.className='label';
+    var text=document.createElement('p');
+    catchReveal.innerHTML='';
+    catchIdle.innerHTML='';
+    var endBox=document.createElement('div');
+    var endBig=document.createElement('span'); endBig.className='big';
+    var endP=document.createElement('p');
+    if(won){
+      /* 45 or more caught: the score shows here, then the final surprise
+         page (Style 2) opens on its own. */
+      label.textContent='You did it — the final surprise is yours';
+      text.textContent='You caught '+catchScore+' of '+CATCH_TOTAL+' gifts. Your final surprise is opening…';
+      catchStatus.textContent='You caught '+catchScore+' — the final surprise is opening.';
+      endBig.textContent='You did it!';
+      endP.innerHTML='You caught <b>'+catchScore+'</b> of '+CATCH_TOTAL+' gifts — the final surprise is opening.';
+    } else {
+      /* Fewer than 45 caught: only the score — no surprise. */
+      label.textContent='Your score';
+      text.textContent='You caught '+catchScore+' of '+CATCH_TOTAL+' gifts.';
+      catchStatus.textContent='The game is over — tap Try Again to play once more.';
+      endBig.textContent='Time is up!';
+      endP.innerHTML='You caught <b>'+catchScore+'</b> of '+CATCH_TOTAL+' gifts.';
+    }
+    catchReveal.appendChild(label); catchReveal.appendChild(text);
+    endBox.appendChild(endBig); endBox.appendChild(endP);
+    /* Retry option: a fresh round from the end screen, win or lose.
+       catchStart is a hoisted function declaration, so wiring it here
+       is safe even though it is defined below. */
+    var retryBtn=document.createElement('button');
+    retryBtn.type='button'; retryBtn.className='btn btn-gold';
+    retryBtn.textContent= won ? 'Play Again ✦' : 'Try Again ✦';
+    retryBtn.style.marginTop='14px';
+    retryBtn.addEventListener('click', catchStart);
+    endBox.appendChild(retryBtn);
+    catchIdle.appendChild(endBox);
+    catchIdle.style.display='grid';
+    burst(70, window.innerWidth/2, window.innerHeight*0.3);
+    if(won) scheduleAdvance(2600);
+  }
+  function catchStart(){
+    if(catchPlaying) return;
+    catchPlayed=true;
+    catchEnded=false;
+    /* A retry after a win must cancel the pending auto-advance to the
+       final surprise, or the fresh round would be cut short. */
+    if(advanceTimer){ clearTimeout(advanceTimer); advanceTimer=null; }
+    catchClearItems();
+    catchReveal.innerHTML='';
+    catchScore=0; catchTimeLeft=30; catchSpawned=0;
+    catchScoreEl.textContent='0';
+    if(catchDropsEl) catchDropsEl.textContent='0 / '+CATCH_TOTAL;
+    catchTimeEl.textContent='30s';
+    catchStatus.textContent='Go! Catch '+CATCH_NEED+' of the '+CATCH_TOTAL+' gifts.';
+    catchIdle.style.display='none';
+    catchPlaying=true; catchPaused=false;
+    catchSpawnItem();
+    catchSpawnTimer=setInterval(catchSpawnItem, 480);
+    catchCountTimer=setInterval(catchCountDown, 1000);
+    catchLastTick=performance.now();
+    catchRafId=requestAnimationFrame(catchTick);
+  }
+  function pauseCatchGame(fromIdx){
+    if(fromIdx!==catchPageIndex || !catchPlaying || catchEnded || catchPaused) return;
+    catchPaused=true;
+    if(catchSpawnTimer) clearInterval(catchSpawnTimer);
+    if(catchCountTimer) clearInterval(catchCountTimer);
+    if(catchRafId) cancelAnimationFrame(catchRafId);
+    catchSpawnTimer=null; catchCountTimer=null; catchRafId=null;
+  }
+  function resumeCatchGame(toIdx){
+    if(toIdx!==catchPageIndex || !catchPlaying || catchEnded || !catchPaused) return;
+    catchPaused=false;
+    if(catchSpawned<CATCH_TOTAL) catchSpawnTimer=setInterval(catchSpawnItem, 480);
+    catchCountTimer=setInterval(catchCountDown, 1000);
+    catchLastTick=performance.now();
+    catchRafId=requestAnimationFrame(catchTick);
+  }
+  if(catchStartBtn) catchStartBtn.addEventListener('click', catchStart);
+
+  /* ---- the final surprise opens only one way: catching 45 or more of
+         the 47 drops in the game above. There is no shortcut to it. ---- */
+
+  /* ---- replay ---- */
+  document.getElementById('replayBtn').addEventListener('click',function(){
+    showPage(0);
+    setTimeout(function(){ burst(80, window.innerWidth/2, window.innerHeight*0.3); }, reduced ? 0 : 500);
+  });
+
+  updateJourney();
+})();
+</script>
+</body>
+</html>
